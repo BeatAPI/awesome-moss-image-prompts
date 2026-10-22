@@ -2,12 +2,6 @@
 
 [Gallery](https://beatapi.io/moss-image-prompts) · [All categories](../../README.md)
 
-### [Ingredient transparency poster for a health food brand](../4-5-aloha-radical-transparency-the-ingredients-fad9ef71.md)
-
-[![Ingredient transparency poster for a health food brand](https://media.beatapi.io/prompt-gallery/moss-image/0bec7e72abb790b9/thumb.webp)](../4-5-aloha-radical-transparency-the-ingredients-fad9ef71.md)
-
-By [ting_](https://x.com/ting_/status/2111657812946473364) · Unknown · 880×1184
-
 ### [An old rusty tube television showing teletubbies in an abandoned dirty apartment](../an-old-rusty-tube-television-showing-teletubbies-in-an-abandoned--071c986e.md)
 
 [![An old rusty tube television showing teletubbies in an abandoned dirty apartment](https://media.beatapi.io/prompt-gallery/moss-image/ce42258854cea240/thumb.webp)](../an-old-rusty-tube-television-showing-teletubbies-in-an-abandoned--071c986e.md)
@@ -104,12 +98,6 @@ By [TraffAlex](https://x.com/TraffAlex/status/2111900775039271308) · Unknown ·
 
 By [TraffAlex](https://x.com/TraffAlex/status/2111892312615711054) · Unknown · 1024×1024
 
-### [A bunch of cats walking on their front paws in the park](../a-bunch-of-cats-walking-on-their-front-paws-in-the-park-70d2ee3d.md)
-
-[![A bunch of cats walking on their front paws in the park](https://media.beatapi.io/prompt-gallery/moss-image/e769ddd09fb4ac3d/thumb.webp)](../a-bunch-of-cats-walking-on-their-front-paws-in-the-park-70d2ee3d.md)
-
-By [Ok-Option-6683](https://www.reddit.com/r/StableDiffusion/comments/1x8p1er/moss_image_is_fun/) · SFT · 2736×1536
-
 ### [A quick, shaky photo taken from a car window of a neon-lit](../a-quick-shaky-photo-taken-from-a-car-window-of-a-neon-lit-7c2cd895.md)
 
 [![A quick, shaky photo taken from a car window of a neon-lit](https://media.beatapi.io/prompt-gallery/moss-image/0a09dcd8cb37f450/thumb.webp)](../a-quick-shaky-photo-taken-from-a-car-window-of-a-neon-lit-7c2cd895.md)
@@ -134,11 +122,11 @@ By [mearbode](https://www.reddit.com/r/StableDiffusion/comments/1x7kc3o/mossimag
 
 By [FortranUA](https://www.reddit.com/r/StableDiffusion/comments/1x8yw6y/mossimage_gens_with_loras/) · Base · 1776×1184
 
-### [A group of different cats in the park](../a-group-of-different-cats-in-the-park-b7bf69cb.md)
+### [A clean flat UI screenshot of a smartphone weather app in dark](../a-clean-flat-ui-screenshot-of-a-smartphone-weather-app-in-dark-d5467aaa.md)
 
-[![A group of different cats in the park](https://media.beatapi.io/prompt-gallery/moss-image/3d389bb5144cc4dd/thumb.webp)](../a-group-of-different-cats-in-the-park-b7bf69cb.md)
+[![A clean flat UI screenshot of a smartphone weather app in dark](https://media.beatapi.io/prompt-gallery/moss-image/52d2876930d6d7bb/thumb.webp)](../a-clean-flat-ui-screenshot-of-a-smartphone-weather-app-in-dark-d5467aaa.md)
 
-By [Ok-Option-6683](https://www.reddit.com/r/StableDiffusion/comments/1x8p1er/moss_image_is_fun/) · SFT · 2736×1536
+By [mearbode](https://www.reddit.com/r/StableDiffusion/comments/1x7kc3o/mossimage_5b_apache_20_on_a_12_gb_rtx_3060_int8/) · SFT · 832×1248
 
 ### [Pink foam curls across wet black sand at sunrise, and pieces of](../pink-foam-curls-across-wet-black-sand-at-sunrise-and-pieces-of-b9b6fc9b.md)
 

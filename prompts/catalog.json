@@ -36,7 +36,7 @@
       "id": "moss-fad9ef7101db",
       "slug": "4-5-aloha-radical-transparency-the-ingredients-fad9ef71",
       "title": "Ingredient transparency poster for a health food brand",
-      "category": "creative",
+      "category": "typography",
       "promptFormat": "text",
       "promptSha256": "fad9ef7101dbc757d0e42cd330ceeeea42dd29a5b92977a51133ea56f8f1a5be",
       "rights": {
@@ -174,7 +174,7 @@
       "id": "moss-29ac4da6c484",
       "slug": "a-dark-psych-fantasy-comic-scene-set-in-a-cramped-storeroom-where-29ac4da6",
       "title": "A dark psych-fantasy comic scene set in a cramped storeroom, where a",
-      "category": "product",
+      "category": "anime",
       "promptFormat": "text",
       "promptSha256": "29ac4da6c484658f8d89afb2f93025afe2449f8d03ca45a853961bbc9bffc9a6",
       "rights": {
@@ -314,7 +314,7 @@
       "id": "moss-012a58ff4882",
       "slug": "color-film-photography-35mm-color-negative-look-heavy-film-grain--012a58ff",
       "title": "Color film photography, 35mm color negative look, heavy film grain, pronounced noise",
-      "category": "architecture",
+      "category": "cinematic",
       "promptFormat": "text",
       "promptSha256": "012a58ff4882091a61a62c63d4f31444f4cc1f1c369af452cdd36cada6a8ecc0",
       "rights": {
@@ -597,7 +597,7 @@
       "id": "moss-03f46be11b76",
       "slug": "tissue-wings-of-a-giant-paper-butterfly-spread-from-the-calm-hand-03f46be1",
       "title": "Tissue wings of a giant paper butterfly spread from the calm hands",
-      "category": "nature",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "03f46be11b7656cdcdced8e04391601b57c64846adf5626be8a895284c040116",
       "rights": {
@@ -686,7 +686,7 @@
       "id": "moss-3f7bb51da36b",
       "slug": "structured-layout-layout-3f7bb51d",
       "title": "Airport security inspection of a time traveler suitcase",
-      "category": "layout",
+      "category": "typography",
       "promptFormat": "layout",
       "promptSha256": "3f7bb51da36bb466fed29033a59e41d6a1237c1943d32bf3324a5dd52ae07029",
       "rights": {
@@ -785,7 +785,7 @@
       "id": "moss-04d2c9e56706",
       "slug": "an-extraordinarily-eerie-hyperrealistic-analog-film-photograph-de-04d2c9e5",
       "title": "An extraordinarily eerie, hyperrealistic analog film photograph depicting a thin, pale-skinned young",
-      "category": "architecture",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "04d2c9e567065a771c09d77de3581f5ecfc6e0ab65b1f8031045f888847686e0",
       "rights": {
@@ -1115,7 +1115,7 @@
       "id": "moss-4e41270e38b3",
       "slug": "a-shaky-slightly-out-of-focus-photo-taken-with-a-direct-phone-fla-4e41270e",
       "title": "A shaky, slightly out-of-focus photo taken with a direct phone flash in",
-      "category": "product",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "4e41270e38b340db5d63e713cf1c63c109d47e809b0ee9497080a67fde7111e7",
       "rights": {
@@ -1245,7 +1245,7 @@
       "id": "moss-08a62502bff7",
       "slug": "rosemary-and-tiny-roses-crown-a-beautiful-young-woman-in-sage-lin-08a62502",
       "title": "Rosemary and tiny roses crown a beautiful young woman in sage linen",
-      "category": "architecture",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "08a62502bff74bb79e2f454a2a618c6f8c8a9a21f2110e09e8db82c51f64d965",
       "rights": {
@@ -1518,7 +1518,7 @@
       "id": "moss-320d2ef4dbf5",
       "slug": "silk-flowers-spill-from-a-straw-hat-on-a-beautiful-young-woman-320d2ef4",
       "title": "Silk flowers spill from a straw hat on a beautiful young woman",
-      "category": "nature",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "320d2ef4dbf5c558e8c8df7a7ba5578ae155971c5dd503dced19bc717a230796",
       "rights": {
@@ -1567,7 +1567,7 @@
       "id": "moss-5b97c3c52ea0",
       "slug": "a-slightly-blurry-mirror-selfie-taken-in-a-messy-bedroom-at-night-5b97c3c5",
       "title": "A slightly blurry mirror selfie taken in a messy bedroom at night",
-      "category": "product",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "5b97c3c52ea06019ef746cf69e633c46d948e0920d33ea4136c0f7a92a0284a0",
       "rights": {
@@ -2018,7 +2018,7 @@
       "id": "moss-611d91729c83",
       "slug": "a-slightly-crooked-phone-photo-of-a-young-woman-in-her-mid-twenti-611d9172",
       "title": "A slightly crooked phone photo of a young woman in her mid-twenties",
-      "category": "product",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "611d91729c831fdcfc366b7b9a10c2a64755d306149b086c234569faa2f11740",
       "rights": {
@@ -2384,7 +2384,7 @@
       "id": "moss-275359143515",
       "slug": "studio-photograph-of-a-dark-green-wine-bottle-on-a-slate-surface-27535914",
       "title": "Studio photograph of a dark green wine bottle on a slate surface",
-      "category": "typography",
+      "category": "product",
       "promptFormat": "text",
       "promptSha256": "2753591435158130f46a582fe698285a14bb7118f6b9b3ab06461cec37d69ab9",
       "rights": {
@@ -2426,7 +2426,7 @@
       "id": "moss-49ff4043fc7b",
       "slug": "electric-green-tea-plants-swirl-over-a-ridge-the-rows-glossy-and-49ff4043",
       "title": "Electric green tea plants swirl over a ridge, the rows glossy and",
-      "category": "nature",
+      "category": "cinematic",
       "promptFormat": "text",
       "promptSha256": "49ff4043fc7b93545b8e18b0b2141d12c44f311f2f74b29042dbefe568042f5b",
       "rights": {
@@ -3253,7 +3253,7 @@
       "id": "moss-54d6188b80e0",
       "slug": "a-medium-wide-shot-with-a-low-angle-presenting-an-androgynous-and-54d6188b",
       "title": "A medium-wide shot with a low angle, presenting an androgynous and hyper-stylized",
-      "category": "nature",
+      "category": "cinematic",
       "promptFormat": "text",
       "promptSha256": "54d6188b80e0fb79d86f883604f9184e256939a65e93d004168ee5483756f3e0",
       "rights": {
@@ -3386,7 +3386,7 @@
       "id": "moss-24840af82371",
       "slug": "apricot-silk-drapes-a-beautiful-young-woman-with-loose-brown-hair-24840af8",
       "title": "Apricot silk drapes a beautiful young woman with loose brown hair as",
-      "category": "architecture",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "24840af823712db9cb08c6c5bc107e3a8ebc229603b40c6be6078b38a437c939",
       "rights": {
@@ -4045,7 +4045,7 @@
       "id": "moss-c8878c6269a4",
       "slug": "a-traditional-japanese-ukiyo-e-woodblock-ink-illustration-on-text-c8878c62",
       "title": "A traditional Japanese ukiyo-e woodblock ink illustration on textured rice paper",
-      "category": "product",
+      "category": "nature",
       "promptFormat": "text",
       "promptSha256": "c8878c6269a4674642815c65c51eef1c7420287885fe97ad23b333570edd364e",
       "rights": {
@@ -4312,7 +4312,7 @@
       "id": "moss-7265eab4a28c",
       "slug": "photo-a-real-top-down-macro-photograph-of-a-real-laboratory-petri-7265eab4",
       "title": "Petri dish with colorful microbial colonies",
-      "category": "typography",
+      "category": "architecture",
       "promptFormat": "text",
       "promptSha256": "7265eab4a28cdcc28a4ceaf164c04b7582d08ed6989109125b8d4aa24faf024a",
       "rights": {
@@ -4359,7 +4359,7 @@
       "id": "moss-618d41e52f2b",
       "slug": "an-extraordinarily-realistic-high-altitude-wildlife-documentary-p-618d41e5",
       "title": "An extraordinarily realistic high-altitude wildlife documentary photograph captured from a professional camera",
-      "category": "nature",
+      "category": "cinematic",
       "promptFormat": "text",
       "promptSha256": "618d41e52f2b6eb0fa08fcdedbc9672b4940283463c9105f83728152c4e49970",
       "rights": {
@@ -4452,7 +4452,7 @@
       "id": "moss-40494d96b98a",
       "slug": "a-live-action-photo-of-a-t-rex-dinosaur-wearing-a-pink-dress-40494d96",
       "title": "A live action photo of a T-rex dinosaur wearing a pink dress",
-      "category": "architecture",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "40494d96b98a5fe6bec29beb2b236fee3670e5fa8ea4fe7622a0ecd30dee6ecb",
       "rights": {
@@ -4725,7 +4725,7 @@
       "id": "moss-4118afe85c8a",
       "slug": "in-the-style-of-a-wes-anderson-movie-symetric-composition-symetry-4118afe8",
       "title": "In the style of a wes anderson movie, symetric composition, symetry layout",
-      "category": "architecture",
+      "category": "cinematic",
       "promptFormat": "text",
       "promptSha256": "4118afe85c8a9089dd52d78e0df3578c5feb335c42397dc2f997aec93a1fcab8",
       "rights": {
@@ -4870,7 +4870,7 @@
       "id": "moss-8ab1377ac78a",
       "slug": "c2n0n-dslr-photo-amateur-photo-candid-photo-underexposed-high-res-8ab1377a",
       "title": "C2n0n, dslr photo, amateur photo, candid photo, underexposed, high resolution",
-      "category": "typography",
+      "category": "architecture",
       "promptFormat": "text",
       "promptSha256": "8ab1377ac78a09e51d396bf613673522065dbc797382678f8dcfdb262e97ff8c",
       "rights": {
@@ -5011,7 +5011,7 @@
       "id": "moss-4789b708f33c",
       "slug": "an-epic-wide-angle-cinematic-shot-of-a-tiny-lone-wanderer-standin-4789b708",
       "title": "An epic, wide-angle cinematic shot of a tiny, lone wanderer standing on",
-      "category": "architecture",
+      "category": "cinematic",
       "promptFormat": "text",
       "promptSha256": "4789b708f33c86fed1264ebba0222b7fedf16c7a3f2cbc3702c23d54ae5146f7",
       "rights": {
@@ -5369,7 +5369,7 @@
       "id": "moss-9ddf5c50996b",
       "slug": "a-surreal-high-fashion-advertisement-portrait-of-a-man-completely-9ddf5c50",
       "title": "A surreal high-fashion advertisement portrait of a man completely covered in polished",
-      "category": "typography",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "9ddf5c50996bd31ded2ec0d49381c13a0b9643a63d656cc8866ba880568ea01b",
       "rights": {
@@ -5499,7 +5499,7 @@
       "id": "moss-4ead2f46a450",
       "slug": "the-location-is-a-professional-television-broadcasting-studio-dur-4ead2f46",
       "title": "The location is a professional television broadcasting studio during the night",
-      "category": "architecture",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "4ead2f46a45046c8d371024a41a8b152bd6ff229715f824133146f4b95917a20",
       "rights": {
@@ -5637,7 +5637,7 @@
       "id": "moss-761f2641a285",
       "slug": "film-still-with-heavy-analog-noise-muted-desaturated-colors-high--761f2641",
       "title": "Film still with heavy analog noise, muted desaturated colors, high contrast, pronounced",
-      "category": "nature",
+      "category": "cinematic",
       "promptFormat": "text",
       "promptSha256": "761f2641a285722c7eafb49139d3bf28023e7f43711176dfbbe60a8c4aa9dedb",
       "rights": {
@@ -5873,7 +5873,7 @@
       "id": "moss-7c4999df95ee",
       "slug": "a-breathtaking-wide-angle-shot-of-a-floating-crystalline-palace-s-7c4999df",
       "title": "A breathtaking wide-angle shot of a floating crystalline palace suspended in a",
-      "category": "nature",
+      "category": "cinematic",
       "promptFormat": "text",
       "promptSha256": "7c4999df95eebdd435653d746c9cf99b5c8c6af1b2d8079763fd0905d4038205",
       "rights": {
@@ -6017,7 +6017,7 @@
       "id": "moss-70d2ee3d9aa1",
       "slug": "a-bunch-of-cats-walking-on-their-front-paws-in-the-park-70d2ee3d",
       "title": "A bunch of cats walking on their front paws in the park",
-      "category": "creative",
+      "category": "nature",
       "promptFormat": "text",
       "promptSha256": "70d2ee3d9aa11b05836cf551302f530a21b0c44e6d3d6bd6160c3b222ebb894a",
       "rights": {
@@ -6195,7 +6195,7 @@
       "id": "moss-6d1c0c0b8b02",
       "slug": "two-plainclothes-detectives-in-white-shirts-one-displaying-a-poli-6d1c0c0b",
       "title": "Two plainclothes detectives in white shirts, one displaying a police badge while",
-      "category": "architecture",
+      "category": "cinematic",
       "promptFormat": "text",
       "promptSha256": "6d1c0c0b8b02cae075bbf9508ff2f7c2f92d5ba852590799389484024df055c9",
       "rights": {
@@ -6338,7 +6338,7 @@
       "id": "moss-8838a0b3b6a9",
       "slug": "in-the-style-of-a-wes-anderson-movie-extravagant-colors-and-gradi-8838a0b3",
       "title": "In the style of a wes anderson movie, extravagant colors and grading",
-      "category": "nature",
+      "category": "cinematic",
       "promptFormat": "text",
       "promptSha256": "8838a0b3b6a9ae901a65ba8bddc62f4d10faaf55410864fb209f86dd4564d814",
       "rights": {
@@ -6426,7 +6426,7 @@
       "id": "moss-769833380d20",
       "slug": "structured-layout-architecture-76983338",
       "title": "Motion-blurred New York fashion editorial",
-      "category": "architecture",
+      "category": "portrait",
       "promptFormat": "layout",
       "promptSha256": "769833380d20995f97c09ee2b77b9eefdc11383657a5cf80a410914c1635a276",
       "rights": {
@@ -6562,7 +6562,7 @@
       "id": "moss-8c2bd0279a2d",
       "slug": "in-the-style-of-a-wes-anderson-movie-symetric-composition-symetry-8c2bd027",
       "title": "In the style of a wes anderson movie, symetric composition, symetry layout",
-      "category": "nature",
+      "category": "cinematic",
       "promptFormat": "text",
       "promptSha256": "8c2bd0279a2ddc8d2d07d4d1fc6b96cf93676b9ec8653545945b0f8b2d845e5d",
       "rights": {
@@ -6660,7 +6660,7 @@
       "id": "moss-7eb9219e12d7",
       "slug": "in-the-style-of-a-wes-anderson-movie-symetric-composition-symetry-7eb9219e",
       "title": "In the style of a wes anderson movie, symetric composition, symetry layout",
-      "category": "architecture",
+      "category": "cinematic",
       "promptFormat": "text",
       "promptSha256": "7eb9219e12d79f27c3914cbc577be2a9de279b80342e367702e6c1e8137feb8d",
       "rights": {
@@ -6797,7 +6797,7 @@
       "id": "moss-9382020b23bf",
       "slug": "a-26-year-old-woman-wearing-a-white-tshirt-and-beige-shorts-sitti-9382020b",
       "title": "A 26-year-old woman wearing a white tshirt and beige shorts sitting on",
-      "category": "nature",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "9382020b23bf826a2d297bf912a08ed625a6231f056a614a553f07b1a220aa5d",
       "rights": {
@@ -6889,7 +6889,7 @@
       "id": "moss-7fbf04ff3413",
       "slug": "a-woman-is-standing-inside-a-small-kitchen-with-metal-counters-an-7fbf04ff",
       "title": "A woman is standing inside a small kitchen with metal counters and",
-      "category": "architecture",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "7fbf04ff3413214165ee096e855a7fd40eb2b40022d5c30d83d8e2739bb0dc87",
       "rights": {
@@ -6983,7 +6983,7 @@
       "id": "moss-d5467aaab6be",
       "slug": "a-clean-flat-ui-screenshot-of-a-smartphone-weather-app-in-dark-d5467aaa",
       "title": "A clean flat UI screenshot of a smartphone weather app in dark",
-      "category": "typography",
+      "category": "creative",
       "promptFormat": "text",
       "promptSha256": "d5467aaab6bee8d0ed44a5ed04b74902ab2a78a7d6b05560e2786204cbeddf27",
       "rights": {
@@ -7171,7 +7171,7 @@
       "id": "moss-b7bf69cb35ea",
       "slug": "a-group-of-different-cats-in-the-park-b7bf69cb",
       "title": "A group of different cats in the park",
-      "category": "creative",
+      "category": "nature",
       "promptFormat": "text",
       "promptSha256": "b7bf69cb35eafd728a50e068114cc4848885354bc62966d1b51c13de1069f39e",
       "rights": {
@@ -7255,7 +7255,7 @@
       "id": "moss-96eb97116115",
       "slug": "a-red-chair-holds-a-beautiful-young-woman-in-a-mint-shop-coat-96eb9711",
       "title": "A red chair holds a beautiful young woman in a mint shop-coat",
-      "category": "nature",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "96eb9711611571c020e2b726251f37958d2ecae4a1adc762aa5f5cc47d3afa4e",
       "rights": {
@@ -7353,7 +7353,7 @@
       "id": "moss-87c2262185b3",
       "slug": "a-tender-fine-art-watercolor-and-pencil-illustration-of-dunk-and--87c22621",
       "title": "A tender fine-art watercolor and pencil illustration of Dunk and Egg from",
-      "category": "architecture",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "87c2262185b32d3f2b9e659711d0b4b95307a81eae1470833f4dde9ac639e4a0",
       "rights": {
@@ -7479,7 +7479,7 @@
       "id": "moss-9c6049acc8f5",
       "slug": "a-long-stem-of-blue-delphinium-crosses-the-frame-in-the-calm-9c6049ac",
       "title": "A long stem of blue delphinium crosses the frame in the calm",
-      "category": "nature",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "9c6049acc8f5ad85b20ed71454508c9fc1dbd2cc291e77171bdd3cb28dc54e13",
       "rights": {
@@ -7570,7 +7570,7 @@
       "id": "moss-95f0bb164ed6",
       "slug": "an-extraordinarily-vivid-hyperrealistic-almost-hallucinatory-extr-95f0bb16",
       "title": "An extraordinarily vivid, hyperrealistic, almost hallucinatory extreme close-up portrait of a rooster",
-      "category": "architecture",
+      "category": "cinematic",
       "promptFormat": "text",
       "promptSha256": "95f0bb164ed611f90e328f0dfb6f76c10f176bdf7492d0844a7b3b9afaeb2eab",
       "rights": {
@@ -7701,7 +7701,7 @@
       "id": "moss-a28b6293c67b",
       "slug": "coral-ranunculus-crowd-the-arms-of-a-beautiful-young-woman-wet-st-a28b6293",
       "title": "Coral ranunculus crowd the arms of a beautiful young woman, wet stems",
-      "category": "nature",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "a28b6293c67b15ff642011ed4099132f203017d2df0af1d13b81c571183cd1ec",
       "rights": {
@@ -8107,7 +8107,7 @@
       "id": "moss-fb995bcf7abc",
       "slug": "a-slightly-blurry-low-angle-phone-photo-taken-in-a-brightly-lit-c-fb995bcf",
       "title": "A slightly blurry, low-angle phone photo taken in a brightly lit convenience",
-      "category": "typography",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "fb995bcf7abc725e23ccdb4c6e63e00bce6f2222f39136c7d8b112a72825a047",
       "rights": {
@@ -8149,7 +8149,7 @@
       "id": "moss-aca638d665cf",
       "slug": "cornflowers-and-poppies-crowd-the-arms-of-a-beautiful-young-woman-aca638d6",
       "title": "Cornflowers and poppies crowd the arms of a beautiful young woman with",
-      "category": "nature",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "aca638d665cfc90de2edf5811e313b84c8327b5c6a388aca8c42a974872fa915",
       "rights": {
@@ -8378,7 +8378,7 @@
       "id": "moss-deebb9eb4562",
       "slug": "in-the-style-of-saving-private-ryan-cinematography-by-janusz-kami-deebb9eb",
       "title": "In the style of Saving Private Ryan, cinematography by Janusz Kamiński, shot",
-      "category": "architecture",
+      "category": "cinematic",
       "promptFormat": "text",
       "promptSha256": "deebb9eb4562d38a4f264a450f51be5a031d87dfb8fbf8c9a48474e0853bfeff",
       "rights": {
@@ -8832,7 +8832,7 @@
       "id": "moss-e1e102563c55",
       "slug": "a-wide-shot-of-a-colossal-ancient-stone-golem-overgrown-with-lush-e1e10256",
       "title": "A wide shot of a colossal, ancient stone golem overgrown with lush",
-      "category": "nature",
+      "category": "cinematic",
       "promptFormat": "text",
       "promptSha256": "e1e102563c551fd6ada63f2b23cbf4bc111b983ed1e1ba9c74e7e998205b2dcd",
       "rights": {
@@ -8925,7 +8925,7 @@
       "id": "moss-ea9ff002e79b",
       "slug": "a-nostalgic-sun-drenched-vintage-illustration-of-a-young-blond-bo-ea9ff002",
       "title": "A nostalgic, sun-drenched vintage illustration of a young blond boy seen from",
-      "category": "nature",
+      "category": "portrait",
       "promptFormat": "text",
       "promptSha256": "ea9ff002e79b278400942bab33c036e75bd8bddfbfb87c3d5053141ef183413b",
       "rights": {

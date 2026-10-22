@@ -2,6 +2,12 @@
 
 [Gallery](https://beatapi.io/moss-image-prompts) · [All categories](../../README.md)
 
+### [A dark psych-fantasy comic scene set in a cramped storeroom, where a](../a-dark-psych-fantasy-comic-scene-set-in-a-cramped-storeroom-where-29ac4da6.md)
+
+[![A dark psych-fantasy comic scene set in a cramped storeroom, where a](https://media.beatapi.io/prompt-gallery/moss-image/e6b73f0a3aab8a61/thumb.webp)](../a-dark-psych-fantasy-comic-scene-set-in-a-cramped-storeroom-where-29ac4da6.md)
+
+By [Zwergdvaerg](https://www.reddit.com/r/StableDiffusion/comments/1x8buns/a_few_moss_images/) · SFT · 1920×1088
+
 ### [A vertically oriented, surreal, hand-drawn anime-style illustration depicting a pale, slender young](../a-vertically-oriented-surreal-hand-drawn-anime-style-illustration-1bc7313d.md)
 
 [![A vertically oriented, surreal, hand-drawn anime-style illustration depicting a pale, slender young](https://media.beatapi.io/prompt-gallery/moss-image/c4dbce165e6f8a89/thumb.webp)](../a-vertically-oriented-surreal-hand-drawn-anime-style-illustration-1bc7313d.md)

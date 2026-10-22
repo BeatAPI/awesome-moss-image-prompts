@@ -10,24 +10,24 @@ Complete prompts beside actual creator images: 59 examples from X and 141 from R
 
 | Collection | Examples |
 | --- | ---: |
-| [Text & posters](prompts/categories/typography.md) | 27 |
-| [Nature & wildlife](prompts/categories/nature.md) | 35 |
-| [Products & advertising](prompts/categories/product.md) | 10 |
-| [JSON layout](prompts/categories/layout.md) | 6 |
-| [Portraits & fashion](prompts/categories/portrait.md) | 37 |
-| [Architecture & spaces](prompts/categories/architecture.md) | 29 |
+| [Text & posters](prompts/categories/typography.md) | 23 |
+| [Nature & wildlife](prompts/categories/nature.md) | 22 |
+| [Products & advertising](prompts/categories/product.md) | 6 |
+| [JSON layout](prompts/categories/layout.md) | 5 |
+| [Portraits & fashion](prompts/categories/portrait.md) | 58 |
+| [Architecture & spaces](prompts/categories/architecture.md) | 16 |
 | [Art & illustration](prompts/categories/illustration.md) | 6 |
-| [Anime & comics](prompts/categories/anime.md) | 13 |
-| [Creative concepts](prompts/categories/creative.md) | 27 |
-| [Cinematic photography](prompts/categories/cinematic.md) | 10 |
+| [Anime & comics](prompts/categories/anime.md) | 14 |
+| [Creative concepts](prompts/categories/creative.md) | 25 |
+| [Cinematic photography](prompts/categories/cinematic.md) | 25 |
 
 ## Featured examples
 
-### [A photograph of a 1950s American diner menu board hanging above a](prompts/a-photograph-of-a-1950s-american-diner-menu-board-hanging-above-a-09b81239.md)
+### [Ingredient transparency poster for a health food brand](prompts/4-5-aloha-radical-transparency-the-ingredients-fad9ef71.md)
 
-[![A photograph of a 1950s American diner menu board hanging above a](https://media.beatapi.io/prompt-gallery/moss-image/2850554dccd6a43b/thumb.webp)](prompts/a-photograph-of-a-1950s-american-diner-menu-board-hanging-above-a-09b81239.md)
+[![Ingredient transparency poster for a health food brand](https://media.beatapi.io/prompt-gallery/moss-image/0bec7e72abb790b9/thumb.webp)](prompts/4-5-aloha-radical-transparency-the-ingredients-fad9ef71.md)
 
-[mearbode](https://www.reddit.com/r/StableDiffusion/comments/1x7kc3o/mossimage_5b_apache_20_on_a_12_gb_rtx_3060_int8/) · [Prompt & settings](prompts/a-photograph-of-a-1950s-american-diner-menu-board-hanging-above-a-09b81239.md)
+[ting_](https://x.com/ting_/status/2111657812946473364) · [Prompt & settings](prompts/4-5-aloha-radical-transparency-the-ingredients-fad9ef71.md)
 
 ### [Two lovebirds sit close together on a dark branch of cherry blossom](prompts/two-lovebirds-sit-close-together-on-a-dark-branch-of-cherry-bloss-00592fef.md)
 
@@ -35,11 +35,11 @@ Complete prompts beside actual creator images: 59 examples from X and 141 from R
 
 [TraffAlex](https://x.com/TraffAlex/status/2111581214695969233) · [Prompt & settings](prompts/two-lovebirds-sit-close-together-on-a-dark-branch-of-cherry-bloss-00592fef.md)
 
-### [A dark psych-fantasy comic scene set in a cramped storeroom, where a](prompts/a-dark-psych-fantasy-comic-scene-set-in-a-cramped-storeroom-where-29ac4da6.md)
+### [An ultra-photorealistic, high-end studio beauty headshot of a beautiful adult white American](prompts/an-ultra-photorealistic-high-end-studio-beauty-headshot-of-a-beau-4d407189.md)
 
-[![A dark psych-fantasy comic scene set in a cramped storeroom, where a](https://media.beatapi.io/prompt-gallery/moss-image/e6b73f0a3aab8a61/thumb.webp)](prompts/a-dark-psych-fantasy-comic-scene-set-in-a-cramped-storeroom-where-29ac4da6.md)
+[![An ultra-photorealistic, high-end studio beauty headshot of a beautiful adult white American](https://media.beatapi.io/prompt-gallery/moss-image/fb7b04cd9a02fe0a/thumb.webp)](prompts/an-ultra-photorealistic-high-end-studio-beauty-headshot-of-a-beau-4d407189.md)
 
-[Zwergdvaerg](https://www.reddit.com/r/StableDiffusion/comments/1x8buns/a_few_moss_images/) · [Prompt & settings](prompts/a-dark-psych-fantasy-comic-scene-set-in-a-cramped-storeroom-where-29ac4da6.md)
+[COMPLOGICGADH](https://www.reddit.com/r/StableDiffusion/comments/1x9dtuy/mosszzart/) · [Prompt & settings](prompts/an-ultra-photorealistic-high-end-studio-beauty-headshot-of-a-beau-4d407189.md)
 
 ### [Structured layout — layout](prompts/structured-layout-layout-26e74d9d.md)
 
@@ -53,11 +53,11 @@ Complete prompts beside actual creator images: 59 examples from X and 141 from R
 
 [AI_Characters](https://www.reddit.com/r/StableDiffusion/comments/1xalo3h/mossimagebase_lora_release_smartphone_snapshot/) · [Prompt & settings](prompts/a-young-red-haired-woman-with-natural-curly-shoulder-length-hair--11544270.md)
 
-### [Color film photography, 35mm color negative look, heavy film grain, pronounced noise](prompts/color-film-photography-35mm-color-negative-look-heavy-film-grain--012a58ff.md)
+### [A small glass prism on a wooden windowsill throws a little rainbow](prompts/a-small-glass-prism-on-a-wooden-windowsill-throws-a-little-rainbo-0a1ba4f8.md)
 
-[![Color film photography, 35mm color negative look, heavy film grain, pronounced noise](https://media.beatapi.io/prompt-gallery/moss-image/57d68aa9f067f42f/thumb.webp)](prompts/color-film-photography-35mm-color-negative-look-heavy-film-grain--012a58ff.md)
+[![A small glass prism on a wooden windowsill throws a little rainbow](https://media.beatapi.io/prompt-gallery/moss-image/21898a262d59a850/thumb.webp)](prompts/a-small-glass-prism-on-a-wooden-windowsill-throws-a-little-rainbo-0a1ba4f8.md)
 
-[FortranUA](https://www.reddit.com/r/StableDiffusion/comments/1x8yw6y/mossimage_gens_with_loras/) · [Prompt & settings](prompts/color-film-photography-35mm-color-negative-look-heavy-film-grain--012a58ff.md)
+[TraffAlex](https://x.com/TraffAlex/status/2111900775039271308) · [Prompt & settings](prompts/a-small-glass-prism-on-a-wooden-windowsill-throws-a-little-rainbo-0a1ba4f8.md)
 
 ### [A haunting, expressive figurative oil painting of a mysterious hooded wanderer carrying](prompts/a-haunting-expressive-figurative-oil-painting-of-a-mysterious-hoo-0be20f75.md)
 
@@ -65,23 +65,23 @@ Complete prompts beside actual creator images: 59 examples from X and 141 from R
 
 [COMPLOGICGADH](https://www.reddit.com/r/StableDiffusion/comments/1x9dtuy/mosszzart/) · [Prompt & settings](prompts/a-haunting-expressive-figurative-oil-painting-of-a-mysterious-hoo-0be20f75.md)
 
-### [A vertically oriented, surreal, hand-drawn anime-style illustration depicting a pale, slender young](prompts/a-vertically-oriented-surreal-hand-drawn-anime-style-illustration-1bc7313d.md)
+### [A dark psych-fantasy comic scene set in a cramped storeroom, where a](prompts/a-dark-psych-fantasy-comic-scene-set-in-a-cramped-storeroom-where-29ac4da6.md)
 
-[![A vertically oriented, surreal, hand-drawn anime-style illustration depicting a pale, slender young](https://media.beatapi.io/prompt-gallery/moss-image/c4dbce165e6f8a89/thumb.webp)](prompts/a-vertically-oriented-surreal-hand-drawn-anime-style-illustration-1bc7313d.md)
+[![A dark psych-fantasy comic scene set in a cramped storeroom, where a](https://media.beatapi.io/prompt-gallery/moss-image/e6b73f0a3aab8a61/thumb.webp)](prompts/a-dark-psych-fantasy-comic-scene-set-in-a-cramped-storeroom-where-29ac4da6.md)
 
-[Zwergdvaerg](https://www.reddit.com/r/StableDiffusion/comments/1x8buns/a_few_moss_images/) · [Prompt & settings](prompts/a-vertically-oriented-surreal-hand-drawn-anime-style-illustration-1bc7313d.md)
+[Zwergdvaerg](https://www.reddit.com/r/StableDiffusion/comments/1x8buns/a_few_moss_images/) · [Prompt & settings](prompts/a-dark-psych-fantasy-comic-scene-set-in-a-cramped-storeroom-where-29ac4da6.md)
 
-### [Ingredient transparency poster for a health food brand](prompts/4-5-aloha-radical-transparency-the-ingredients-fad9ef71.md)
+### [An old rusty tube television showing teletubbies in an abandoned dirty apartment](prompts/an-old-rusty-tube-television-showing-teletubbies-in-an-abandoned--071c986e.md)
 
-[![Ingredient transparency poster for a health food brand](https://media.beatapi.io/prompt-gallery/moss-image/0bec7e72abb790b9/thumb.webp)](prompts/4-5-aloha-radical-transparency-the-ingredients-fad9ef71.md)
+[![An old rusty tube television showing teletubbies in an abandoned dirty apartment](https://media.beatapi.io/prompt-gallery/moss-image/ce42258854cea240/thumb.webp)](prompts/an-old-rusty-tube-television-showing-teletubbies-in-an-abandoned--071c986e.md)
 
-[ting_](https://x.com/ting_/status/2111657812946473364) · [Prompt & settings](prompts/4-5-aloha-radical-transparency-the-ingredients-fad9ef71.md)
+[Ok-Option-6683](https://www.reddit.com/r/StableDiffusion/comments/1x8p1er/moss_image_is_fun/) · [Prompt & settings](prompts/an-old-rusty-tube-television-showing-teletubbies-in-an-abandoned--071c986e.md)
 
-### [In the style of the revenant, wide shot, cinematic movie still, anamorphic](prompts/in-the-style-of-the-revenant-wide-shot-cinematic-movie-still-anam-00eb41a6.md)
+### [Color film photography, 35mm color negative look, heavy film grain, pronounced noise](prompts/color-film-photography-35mm-color-negative-look-heavy-film-grain--012a58ff.md)
 
-[![In the style of the revenant, wide shot, cinematic movie still, anamorphic](https://media.beatapi.io/prompt-gallery/moss-image/6bfcf850e4422628/thumb.webp)](prompts/in-the-style-of-the-revenant-wide-shot-cinematic-movie-still-anam-00eb41a6.md)
+[![Color film photography, 35mm color negative look, heavy film grain, pronounced noise](https://media.beatapi.io/prompt-gallery/moss-image/57d68aa9f067f42f/thumb.webp)](prompts/color-film-photography-35mm-color-negative-look-heavy-film-grain--012a58ff.md)
 
-[RauschCraft](https://www.reddit.com/r/StableDiffusion/comments/1x8apux/mossing_around_in_4k/) · [Prompt & settings](prompts/in-the-style-of-the-revenant-wide-shot-cinematic-movie-still-anam-00eb41a6.md)
+[FortranUA](https://www.reddit.com/r/StableDiffusion/comments/1x8yw6y/mossimage_gens_with_loras/) · [Prompt & settings](prompts/color-film-photography-35mm-color-negative-look-heavy-film-grain--012a58ff.md)
 
 ## What is verified?
 

@@ -2,6 +2,12 @@
 
 [Gallery](https://beatapi.io/moss-image-prompts) · [All categories](../../README.md)
 
+### [Ingredient transparency poster for a health food brand](../4-5-aloha-radical-transparency-the-ingredients-fad9ef71.md)
+
+[![Ingredient transparency poster for a health food brand](https://media.beatapi.io/prompt-gallery/moss-image/0bec7e72abb790b9/thumb.webp)](../4-5-aloha-radical-transparency-the-ingredients-fad9ef71.md)
+
+By [ting_](https://x.com/ting_/status/2111657812946473364) · Unknown · 880×1184
+
 ### [A photograph of a 1950s American diner menu board hanging above a](../a-photograph-of-a-1950s-american-diner-menu-board-hanging-above-a-09b81239.md)
 
 [![A photograph of a 1950s American diner menu board hanging above a](https://media.beatapi.io/prompt-gallery/moss-image/2850554dccd6a43b/thumb.webp)](../a-photograph-of-a-1950s-american-diner-menu-board-hanging-above-a-09b81239.md)
@@ -13,6 +19,12 @@ By [mearbode](https://www.reddit.com/r/StableDiffusion/comments/1x7kc3o/mossimag
 [![An elaborate dark medieval tapestry and illuminated-manuscript artwork inspired by House of](https://media.beatapi.io/prompt-gallery/moss-image/9249f3c7cc272036/thumb.webp)](../an-elaborate-dark-medieval-tapestry-and-illuminated-manuscript-ar-0f003b08.md)
 
 By [tekprodfx16](https://www.reddit.com/r/StableDiffusion/comments/1x7t5v0/moss_is_an_incredible_model_been_doing_some_early/) · Base · 832×1216
+
+### [Airport security inspection of a time traveler suitcase](../structured-layout-layout-3f7bb51d.md)
+
+[![Airport security inspection of a time traveler suitcase](https://media.beatapi.io/prompt-gallery/moss-image/fa944816ec5cd0bb/thumb.webp)](../structured-layout-layout-3f7bb51d.md)
+
+By [plasm0](https://x.com/plasm0/status/2112345071764804019) · Unknown · 3168×2368
 
 ### [Middle-earth: the fiery Eye of Sauron hovers above the jagged black tower](../middle-earth-the-fiery-eye-of-sauron-hovers-above-the-jagged-blac-19241705.md)
 
@@ -31,12 +43,6 @@ By [mearbode](https://www.reddit.com/r/StableDiffusion/comments/1x7kc3o/mossimag
 [![A 1930s Art Deco travel poster for an imaginary airship route](https://media.beatapi.io/prompt-gallery/moss-image/57d9daeb5d71c605/thumb.webp)](../a-1930s-art-deco-travel-poster-for-an-imaginary-airship-route-20674a49.md)
 
 By [mearbode](https://www.reddit.com/r/StableDiffusion/comments/1x7kc3o/mossimage_5b_apache_20_on_a_12_gb_rtx_3060_int8/) · SFT · 832×1248
-
-### [Studio photograph of a dark green wine bottle on a slate surface](../studio-photograph-of-a-dark-green-wine-bottle-on-a-slate-surface-27535914.md)
-
-[![Studio photograph of a dark green wine bottle on a slate surface](https://media.beatapi.io/prompt-gallery/moss-image/14b704b0209164d9/thumb.webp)](../studio-photograph-of-a-dark-green-wine-bottle-on-a-slate-surface-27535914.md)
-
-By [mearbode](https://www.reddit.com/r/StableDiffusion/comments/1x7kc3o/mossimage_5b_apache_20_on_a_12_gb_rtx_3060_int8/) · SFT · 1024×1024
 
 ### [Heavy film grain, desaturated colors, 1990s VHS tape recording style, a 10](../heavy-film-grain-desaturated-colors-1990s-vhs-tape-recording-styl-290555a4.md)
 
@@ -62,35 +68,17 @@ By [tekprodfx16](https://www.reddit.com/r/StableDiffusion/comments/1x7t5v0/moss_
 
 By [tekprodfx16](https://www.reddit.com/r/StableDiffusion/comments/1x7t5v0/moss_is_an_incredible_model_been_doing_some_early/) · Base · 832×1216
 
-### [Petri dish with colorful microbial colonies](../photo-a-real-top-down-macro-photograph-of-a-real-laboratory-petri-7265eab4.md)
-
-[![Petri dish with colorful microbial colonies](https://media.beatapi.io/prompt-gallery/moss-image/5e5e0c5263ed8c1b/thumb.webp)](../photo-a-real-top-down-macro-photograph-of-a-real-laboratory-petri-7265eab4.md)
-
-By [plasm0](https://x.com/plasm0/status/2112621214418223282) · Unknown · 4000×4000
-
 ### [A single-story retro roadside diner featuring illuminated neon signage and wide plate-glass](../a-single-story-retro-roadside-diner-featuring-illuminated-neon-si-848a67e8.md)
 
 [![A single-story retro roadside diner featuring illuminated neon signage and wide plate-glass](https://media.beatapi.io/prompt-gallery/moss-image/21eafc8f64e7adbf/thumb.webp)](../a-single-story-retro-roadside-diner-featuring-illuminated-neon-si-848a67e8.md)
 
 By [East_Shoe8814](https://www.reddit.com/r/StableDiffusion/comments/1x7m25o/official_comfyorg_mossimage_weights_are_now/) · SFT · 2208×1088
 
-### [C2n0n, dslr photo, amateur photo, candid photo, underexposed, high resolution](../c2n0n-dslr-photo-amateur-photo-candid-photo-underexposed-high-res-8ab1377a.md)
-
-[![C2n0n, dslr photo, amateur photo, candid photo, underexposed, high resolution](https://media.beatapi.io/prompt-gallery/moss-image/6a4628c247832138/thumb.webp)](../c2n0n-dslr-photo-amateur-photo-candid-photo-underexposed-high-res-8ab1377a.md)
-
-By [FortranUA](https://www.reddit.com/r/StableDiffusion/comments/1x8yw6y/mossimage_gens_with_loras/) · Base · 1776×1184
-
 ### [An exquisite fine-art woodcut and Japanese ink-wash fusion inspired by Game of](../an-exquisite-fine-art-woodcut-and-japanese-ink-wash-fusion-inspir-8fe948a5.md)
 
 [![An exquisite fine-art woodcut and Japanese ink-wash fusion inspired by Game of](https://media.beatapi.io/prompt-gallery/moss-image/d8e1262b43f60859/thumb.webp)](../an-exquisite-fine-art-woodcut-and-japanese-ink-wash-fusion-inspir-8fe948a5.md)
 
 By [tekprodfx16](https://www.reddit.com/r/StableDiffusion/comments/1x7t5v0/moss_is_an_incredible_model_been_doing_some_early/) · Base · 832×1216
-
-### [A surreal high-fashion advertisement portrait of a man completely covered in polished](../a-surreal-high-fashion-advertisement-portrait-of-a-man-completely-9ddf5c50.md)
-
-[![A surreal high-fashion advertisement portrait of a man completely covered in polished](https://media.beatapi.io/prompt-gallery/moss-image/6a8837604b0357b3/thumb.webp)](../a-surreal-high-fashion-advertisement-portrait-of-a-man-completely-9ddf5c50.md)
-
-By [COMPLOGICGADH](https://www.reddit.com/r/StableDiffusion/comments/1x9dtuy/mosszzart/) · Base · 1088×1280
 
 ### [Middle-earth: Gandalf the Grey on the narrow bridge of Khazad-dum faces a](../middle-earth-gandalf-the-grey-on-the-narrow-bridge-of-khazad-dum--a1c88324.md)
 
@@ -128,12 +116,6 @@ By [tekprodfx16](https://www.reddit.com/r/StableDiffusion/comments/1x7t5v0/moss_
 
 By [tekprodfx16](https://www.reddit.com/r/StableDiffusion/comments/1x7t5v0/moss_is_an_incredible_model_been_doing_some_early/) · Base · 1024×1536
 
-### [A clean flat UI screenshot of a smartphone weather app in dark](../a-clean-flat-ui-screenshot-of-a-smartphone-weather-app-in-dark-d5467aaa.md)
-
-[![A clean flat UI screenshot of a smartphone weather app in dark](https://media.beatapi.io/prompt-gallery/moss-image/52d2876930d6d7bb/thumb.webp)](../a-clean-flat-ui-screenshot-of-a-smartphone-weather-app-in-dark-d5467aaa.md)
-
-By [mearbode](https://www.reddit.com/r/StableDiffusion/comments/1x7kc3o/mossimage_5b_apache_20_on_a_12_gb_rtx_3060_int8/) · SFT · 832×1248
-
 ### [Chicago street portrait with a vintage soda machine](../structured-layout-typography-e2db4575.md)
 
 [![Chicago street portrait with a vintage soda machine](https://media.beatapi.io/prompt-gallery/moss-image/cea24c2a38f50e12/thumb.webp)](../structured-layout-typography-e2db4575.md)
@@ -157,9 +139,3 @@ By [tekprodfx16](https://www.reddit.com/r/StableDiffusion/comments/1x7t5v0/moss_
 [![Middle-earth: enormous red-gold dragon Smaug coils over an ocean of treasure beneath](https://media.beatapi.io/prompt-gallery/moss-image/d8b040dace82dcc0/thumb.webp)](../middle-earth-enormous-red-gold-dragon-smaug-coils-over-an-ocean-o-f172591b.md)
 
 By [tekprodfx16](https://www.reddit.com/r/StableDiffusion/comments/1x7t5v0/moss_is_an_incredible_model_been_doing_some_early/) · Base · 1536×1024
-
-### [A slightly blurry, low-angle phone photo taken in a brightly lit convenience](../a-slightly-blurry-low-angle-phone-photo-taken-in-a-brightly-lit-c-fb995bcf.md)
-
-[![A slightly blurry, low-angle phone photo taken in a brightly lit convenience](https://media.beatapi.io/prompt-gallery/moss-image/259449bfd5bd8086/thumb.webp)](../a-slightly-blurry-low-angle-phone-photo-taken-in-a-brightly-lit-c-fb995bcf.md)
-
-By [tricck3zz](https://www.reddit.com/r/StableDiffusion/comments/1x80yc2/mossimage_some_first_impressions/) · Base · 720×1280

@@ -8,16 +8,16 @@
 
 ## 分类
 
-- [Text & posters](prompts/categories/typography.md) — 27
-- [Nature & wildlife](prompts/categories/nature.md) — 35
-- [Products & advertising](prompts/categories/product.md) — 10
-- [JSON layout](prompts/categories/layout.md) — 6
-- [Portraits & fashion](prompts/categories/portrait.md) — 37
-- [Architecture & spaces](prompts/categories/architecture.md) — 29
+- [Text & posters](prompts/categories/typography.md) — 23
+- [Nature & wildlife](prompts/categories/nature.md) — 22
+- [Products & advertising](prompts/categories/product.md) — 6
+- [JSON layout](prompts/categories/layout.md) — 5
+- [Portraits & fashion](prompts/categories/portrait.md) — 58
+- [Architecture & spaces](prompts/categories/architecture.md) — 16
 - [Art & illustration](prompts/categories/illustration.md) — 6
-- [Anime & comics](prompts/categories/anime.md) — 13
-- [Creative concepts](prompts/categories/creative.md) — 27
-- [Cinematic photography](prompts/categories/cinematic.md) — 10
+- [Anime & comics](prompts/categories/anime.md) — 14
+- [Creative concepts](prompts/categories/creative.md) — 25
+- [Cinematic photography](prompts/categories/cinematic.md) — 25
 
 ## 来源核验
 

@@ -8,12 +8,6 @@
 
 By [mearbode](https://www.reddit.com/r/StableDiffusion/comments/1x7kc3o/mossimage_5b_apache_20_on_a_12_gb_rtx_3060_int8/) · SFT · 1248×832
 
-### [Airport security inspection of a time traveler suitcase](../structured-layout-layout-3f7bb51d.md)
-
-[![Airport security inspection of a time traveler suitcase](https://media.beatapi.io/prompt-gallery/moss-image/fa944816ec5cd0bb/thumb.webp)](../structured-layout-layout-3f7bb51d.md)
-
-By [plasm0](https://x.com/plasm0/status/2112345071764804019) · Unknown · 3168×2368
-
 ### [Structured layout — layout](../structured-layout-layout-9e2e54a5.md)
 
 [![Structured layout — layout](https://media.beatapi.io/prompt-gallery/moss-image/c33b444dbdbbdc44/thumb.webp)](../structured-layout-layout-9e2e54a5.md)
