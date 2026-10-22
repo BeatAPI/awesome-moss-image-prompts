@@ -1,12 +1,12 @@
-# Chicago street portrait with a vintage soda machine
+# Chicago street portrait beside a vintage soda machine
 
-[Open interactive example](https://beatapi.io/prompts/moss-image/structured-layout-typography-e2db4575) · [Original post](https://x.com/plasm0/status/2111855098758344830)
+[Gallery](https://beatapi.io/prompts/moss-image/structured-layout-typography-e2db4575) · [Source](https://x.com/plasm0/status/2111855176097136973)
 
-![Chicago street portrait with a vintage soda machine](https://media.beatapi.io/prompt-gallery/moss-image/cea24c2a38f50e12/image.webp)
+![Chicago street portrait beside a vintage soda machine](https://media.beatapi.io/prompt-gallery/moss-image/cea24c2a38f50e12/image.webp)
 
 ## Prompt
 
-```json
+~~~~json
 {
   "subject": {
     "identity": "adult woman, a Chicago local",
@@ -249,21 +249,14 @@
     "presentation": "output the finished flat collage directly, a realistic photo collage with clean flat edges and natural skin"
   }
 }
-```
+~~~~
 
-## Generation facts
+## Settings
 
-```json
+~~~~json
 {
   "model": "MOSS-Image",
-  "variant": "Unknown",
   "width": 1776,
   "height": 2368
 }
-```
-
-Creator: **plasm0** on x. Prompt evidence: `same-author-thread`.
-
-[Original prompt](https://x.com/plasm0/status/2111855176097136973)
-
-Unspecified settings were not published or could not be recovered. Creator media rights are retained; attribution is not commercial reuse permission.
+~~~~

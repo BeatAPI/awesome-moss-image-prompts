@@ -1,12 +1,12 @@
 # Motion-blurred New York fashion editorial
 
-[Open interactive example](https://beatapi.io/prompts/moss-image/structured-layout-architecture-76983338) · [Original post](https://x.com/plasm0/status/2111956437295563029)
+[Gallery](https://beatapi.io/prompts/moss-image/structured-layout-architecture-76983338) · [Source](https://x.com/plasm0/status/2111956441745482149)
 
 ![Motion-blurred New York fashion editorial](https://media.beatapi.io/prompt-gallery/moss-image/2cbd18cb6f6220b3/image.webp)
 
 ## Prompt
 
-```json
+~~~~json
 {
   "photo": {
     "type": "black-and-white street fashion editorial photograph with extreme motion blur, the model and her teddy bear the only sharp things in a frame of rushing streaks",
@@ -70,21 +70,14 @@
     "finish": "sharp focus on the woman's face, body and the bear's toothy grin, everything else in the frame streaked with motion"
   }
 }
-```
+~~~~
 
-## Generation facts
+## Settings
 
-```json
+~~~~json
 {
   "model": "MOSS-Image",
-  "variant": "Unknown",
   "width": 1776,
   "height": 2368
 }
-```
-
-Creator: **plasm0** on x. Prompt evidence: `same-author-thread`.
-
-[Original prompt](https://x.com/plasm0/status/2111956441745482149)
-
-Unspecified settings were not published or could not be recovered. Creator media rights are retained; attribution is not commercial reuse permission.
+~~~~

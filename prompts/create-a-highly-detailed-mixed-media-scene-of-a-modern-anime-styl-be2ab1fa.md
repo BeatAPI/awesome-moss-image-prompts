@@ -1,12 +1,12 @@
 # Create a highly detailed mixed-media scene of a modern anime-style illustrated girl
 
-[Open interactive example](https://beatapi.io/prompts/moss-image/create-a-highly-detailed-mixed-media-scene-of-a-modern-anime-styl-be2ab1fa) · [Original post](https://www.reddit.com/r/StableDiffusion/comments/1x8wm25/first_time_using_comfyui_tried_moss/)
+[Gallery](https://beatapi.io/prompts/moss-image/create-a-highly-detailed-mixed-media-scene-of-a-modern-anime-styl-be2ab1fa) · [Source](https://www.reddit.com/r/StableDiffusion/comments/1x8wm25/first_time_using_comfyui_tried_moss/)
 
 ![Create a highly detailed mixed-media scene of a modern anime-style illustrated girl](https://media.beatapi.io/prompt-gallery/moss-image/600c399d9c8d9332/image.webp)
 
 ## Prompt
 
-```text
+~~~~text
 Create a highly detailed mixed-media scene of a modern anime-style illustrated girl composited into a photorealistic real-world convenience store interior.
 
 The background must be a believable IRL convenience store: bright fluorescent ceiling lights, refrigerator doors, drink bottles, packaged snacks, price labels, shelves, tiled floor, checkout signage in the distance, and realistic store textures. It should look like an actual photographed late-night convenience store, not a painted or illustrated one.
@@ -28,24 +28,20 @@ The challenge is to make the anime character feel convincingly integrated into t
 The final image should look like a sophisticated anime-character-in-real-life composite, with convincing spatial integration and lighting coherence.
 
 No text, no watermark, no logo.
-```
+~~~~
 
-## Generation facts
+## Settings
 
-```json
+~~~~json
 {
   "model": "MOSS-Image",
-  "variant": "SFT",
   "width": 2560,
   "height": 1440,
   "seed": 188670792544589,
   "steps": 50,
   "cfg": 3.0,
   "sampler_name": "euler",
-  "scheduler": "sgm_uniform"
+  "scheduler": "sgm_uniform",
+  "variant": "SFT"
 }
-```
-
-Creator: **Roorem10** on reddit. Prompt evidence: `original-image-metadata`.
-
-Unspecified settings were not published or could not be recovered. Creator media rights are retained; attribution is not commercial reuse permission.
+~~~~

@@ -1,12 +1,12 @@
 # Detective corkboard about a world-controlling pigeon
 
-[Open interactive example](https://beatapi.io/prompts/moss-image/structured-layout-typography-e2f4569f) · [Original post](https://x.com/plasm0/status/2112341476483146153)
+[Gallery](https://beatapi.io/prompts/moss-image/structured-layout-typography-e2f4569f) · [Source](https://x.com/plasm0/status/2112341502009700801)
 
 ![Detective corkboard about a world-controlling pigeon](https://media.beatapi.io/prompt-gallery/moss-image/7dc84b8084833f2a/image.webp)
 
 ## Prompt
 
-```json
+~~~~json
 {
   "artwork": {
     "type": "maximalist absurdist surreal collage, a photograph of a crowded conspiracy-theory corkboard, extremely detailed and chaotic",
@@ -101,21 +101,14 @@
     "finish": "a sharp, detailed photo where every piece of evidence can be studied, readable text on the headline and the large sticky note"
   }
 }
-```
+~~~~
 
-## Generation facts
+## Settings
 
-```json
+~~~~json
 {
   "model": "MOSS-Image",
-  "variant": "Unknown",
   "width": 2368,
   "height": 3168
 }
-```
-
-Creator: **plasm0** on x. Prompt evidence: `same-author-thread`.
-
-[Original prompt](https://x.com/plasm0/status/2112341502009700801)
-
-Unspecified settings were not published or could not be recovered. Creator media rights are retained; attribution is not commercial reuse permission.
+~~~~

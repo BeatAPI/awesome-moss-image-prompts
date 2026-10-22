@@ -1,12 +1,12 @@
-# Petri dish with colorful microbial colonies
+# Colorful microbial colonies in a Petri dish
 
-[Open interactive example](https://beatapi.io/prompts/moss-image/photo-a-real-top-down-macro-photograph-of-a-real-laboratory-petri-7265eab4) · [Original post](https://x.com/plasm0/status/2112621214418223282)
+[Gallery](https://beatapi.io/prompts/moss-image/photo-a-real-top-down-macro-photograph-of-a-real-laboratory-petri-7265eab4) · [Source](https://x.com/plasm0/status/2112621221867348016)
 
-![Petri dish with colorful microbial colonies](https://media.beatapi.io/prompt-gallery/moss-image/5e5e0c5263ed8c1b/image.webp)
+![Colorful microbial colonies in a Petri dish](https://media.beatapi.io/prompt-gallery/moss-image/5e5e0c5263ed8c1b/image.webp)
 
 ## Prompt
 
-```text
+~~~~text
 PHOTO: A real top-down macro photograph of a real laboratory petri dish overgrown with mold and bacterial colonies, a documentary lab photo that happens to be breathtakingly beautiful. Shot with a macro lens from directly above, the whole round dish in the frame, slightly off-center, square format. Completely real, messy biological growth on real agar: nothing perfectly round, nothing symmetrical, nothing plastic or toy-like, not an illustration, not CGI.
 
 DISH: A {slightly scratched clear glass|thick vintage borosilicate glass|clear plastic|slightly fogged glass|heavy old laboratory glass} petri dish with a thick rim, with {tiny condensation droplets clinging to the inner edge|a faint smudged marker label on the side|a small chip in the rim|a strip of lab tape with a smudged handwritten label|faint fingerprints on the glass}.
@@ -34,21 +34,14 @@ LIGHTING: {soft, diffused overhead lab light with some light passing up through 
 COLOR MOOD: an overall {jewel-toned|pastel|autumnal|oceanic|neon-bright|earthy|sunset-warm|icy-cool|candy-colored|moody and dark} feeling, full of shades within shades.
 
 STYLE: Real scientific macro photography, organic, imperfect and alive, beautiful by accident, sharp, extremely detailed, every colony a tiny world of its own.
-```
+~~~~
 
-## Generation facts
+## Settings
 
-```json
+~~~~json
 {
   "model": "MOSS-Image",
-  "variant": "Unknown",
   "width": 4000,
   "height": 4000
 }
-```
-
-Creator: **plasm0** on x. Prompt evidence: `same-author-thread`.
-
-[Original prompt](https://x.com/plasm0/status/2112621221867348016)
-
-Unspecified settings were not published or could not be recovered. Creator media rights are retained; attribution is not commercial reuse permission.
+~~~~

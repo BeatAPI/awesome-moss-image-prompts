@@ -1,12 +1,12 @@
 # A striking surrealist fine-art painting that seamlessly fuses photographic realism with expressive
 
-[Open interactive example](https://beatapi.io/prompts/moss-image/a-striking-surrealist-fine-art-painting-that-seamlessly-fuses-pho-792874f4) · [Original post](https://www.reddit.com/r/StableDiffusion/comments/1x9dtuy/mosszzart/)
+[Gallery](https://beatapi.io/prompts/moss-image/a-striking-surrealist-fine-art-painting-that-seamlessly-fuses-pho-792874f4) · [Source](https://www.reddit.com/r/StableDiffusion/comments/1x9dtuy/mosszzart/)
 
 ![A striking surrealist fine-art painting that seamlessly fuses photographic realism with expressive](https://media.beatapi.io/prompt-gallery/moss-image/9204f79778183e39/image.webp)
 
 ## Prompt
 
-```text
+~~~~text
 A striking surrealist fine-art painting that seamlessly fuses photographic realism with expressive oil painting, set inside an immense, absolute black void. The composition is asymmetrical and dramatic: a stylish adult white man occupies the LEFT side of the image, while an enormous explosion of spectral color and flowers bursts across the RIGHT side. The man and the colorful phenomenon are on opposite sides of a jagged tear in reality, connected by the katana piercing through the darkness.
 
 The man has sharply spiked platinum-blond hair and wears small, round, vivid green-tinted glasses with thin, elegant polished gold frames. His face is realistically rendered, with a focused, strained expression and a determined gaze directed toward the point where his sword breaks through the void. He wears an immaculate white tailored suit jacket and matching white trousers, a brilliant saturated red dress shirt, and a vivid neon-pink belt. On his feet are distinctive bright-red cowboy-style shoes: sleek, fashionable Western-inspired footwear with pointed toes, sculpted heels, subtle cowboy boot detailing and glossy red leather. The shoes look stylish, unusual and deliberate, not ordinary boots or modern sneakers.
@@ -20,30 +20,26 @@ An extraordinary abundance of flowers emerges from within the spectrum. Vivid re
 The man's silhouette remains sharply separated from the color explosion, illuminated by subtle reflected reds, greens and magentas along the edges of his white suit. His green glasses catch a tiny reflection of the spectrum. The black void remains deep, uninterrupted and almost absolute around the left side and upper portions of the image, amplifying the contrast between darkness, realistic human presence and the luminous painterly rupture. The visual narrative is unmistakable: the man is outside the colorful world, struggling to pierce and tear open the black void with his katana, while an immense world of flowers and spectral color bursts out on the other side.
 
 Sophisticated contemporary surrealism, realistic figurative painting, masterful chiaroscuro, highly detailed facial features, natural human anatomy, expressive body mechanics, visible oil-paint texture, bold gestural brushwork, thick impasto highlights, luminous pigment transitions, extraordinary contrast between black negative space and vibrant color, gallery-quality fine art, cinematic visual storytelling, meticulously controlled asymmetrical composition. The image should feel like a realistic painted scene gradually transforming into an explosive abstract oil painting, never a generic digital rainbow illustration.
-```
+~~~~
 
 ## Negative prompt
 
-```text
+~~~~text
 photorealistic photograph without painterly texture,bad hands ,bad fingers , flat digital illustration, anime, manga, cartoon, generic superhero poster, 3D CGI, plastic skin, smooth airbrushing, ordinary rainbow, rainbow arch across the sky, colorful background covering the entire image, man standing inside the flowers, man positioned on the same side as the color explosion, relaxed neutral pose, upright fashion pose, straight rigid legs, casual walking, smiling, calm expression, missing katana, sword held casually, sword pointing away from the rupture, sword floating independently, no visible tear, colors emerging from behind the man's body, flowers growing from the ground, bouquet in hand, sparse flowers, isolated tiny rainbow, dull colors, muddy color transitions, symmetrical composition, centered figure, black void replaced by a landscape, white background, blonde hair without spikes, brown hair, long hair, missing glasses, rectangular glasses, black glasses frames, silver glasses frames, opaque sunglasses, missing gold frame, missing green lenses, black suit, red suit, white shirt, missing red shirt, missing neon-pink belt, high heels, stiletto shoes, ordinary sneakers, black shoes, brown cowboy boots, oversized boots, round-toe shoes, missing cowboy styling, malformed hands, extra fingers, fused fingers, duplicated katana, bent blade, extra limbs, distorted anatomy, floating feet, broken joints, excessive lens flare, illegible text, watermark, logo, border
-```
+~~~~
 
-## Generation facts
+## Settings
 
-```json
+~~~~json
 {
   "model": "MOSS-Image",
-  "variant": "Base",
   "width": 1536,
   "height": 832,
   "seed": 77487760,
   "steps": 45,
   "cfg": 4,
   "sampler_name": "euler",
-  "scheduler": "sgm_uniform"
+  "scheduler": "sgm_uniform",
+  "variant": "Base"
 }
-```
-
-Creator: **COMPLOGICGADH** on reddit. Prompt evidence: `original-image-metadata`.
-
-Unspecified settings were not published or could not be recovered. Creator media rights are retained; attribution is not commercial reuse permission.
+~~~~

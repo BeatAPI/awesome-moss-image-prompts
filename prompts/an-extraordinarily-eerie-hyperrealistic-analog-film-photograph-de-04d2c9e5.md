@@ -1,33 +1,29 @@
 # An extraordinarily eerie, hyperrealistic analog film photograph depicting a thin, pale-skinned young
 
-[Open interactive example](https://beatapi.io/prompts/moss-image/an-extraordinarily-eerie-hyperrealistic-analog-film-photograph-de-04d2c9e5) · [Original post](https://www.reddit.com/r/StableDiffusion/comments/1x8buns/a_few_moss_images/)
+[Gallery](https://beatapi.io/prompts/moss-image/an-extraordinarily-eerie-hyperrealistic-analog-film-photograph-de-04d2c9e5) · [Source](https://www.reddit.com/r/StableDiffusion/comments/1x8buns/a_few_moss_images/)
 
 ![An extraordinarily eerie, hyperrealistic analog film photograph depicting a thin, pale-skinned young](https://media.beatapi.io/prompt-gallery/moss-image/abc4c66c09093388/image.webp)
 
 ## Prompt
 
-```text
+~~~~text
 An extraordinarily eerie, hyperrealistic analog film photograph depicting a thin, pale-skinned young adult woman sitting alone on a thick, vividly orange shag-carpeted floor in a strange, nearly empty room, the entire scene possessing the disquieting atmosphere of a forgotten experimental horror film from the late 1970s. The woman has a slender, almost frail physique, narrow shoulders, delicate wrists, and a softly angular face framed by short, unevenly cut chestnut-brown hair arranged in a slightly disheveled pixie cut, with wispy strands falling across her forehead and curling irregularly around her ears. Her complexion is exceptionally pale, with faint bluish undertones, subtle redness around her nose, and pronounced grayish-purple shadows beneath her tired, heavy-lidded eyes. Her expression is vacant, exhausted, and strangely resigned, her lips resting slightly apart as she gazes toward the camera with an absent, melancholy stare, seemingly too fatigued to acknowledge the extraordinary presence beside her. She wears an oversized, somewhat worn knitted sweater with broad horizontal stripes of charcoal black and faded medium gray, the heavy fabric hanging loosely from her narrow shoulders, its sleeves extending partly over her hands. A short magenta-and-black plaid miniskirt spreads unevenly across her thighs, its saturated pink-purple tartan pattern providing a startling contrast against the muted sweater and brilliantly orange carpet. Long, soft gray thigh-high socks cover her legs, their knitted fabric slightly rumpled around her knees. She sits in an awkward, unposed position, leaning faintly backward against the wall, one knee bent inward and the other leg extending diagonally across the thick carpeting, her hands resting limply near her sides. The room itself is unsettlingly simple, dominated by an enormous expanse of flat, powdery light-blue wall and the dense, almost aggressively saturated burnt-orange shag carpet, whose exceptionally long, tangled synthetic fibers catch the harsh illumination and form innumerable minute shadows, creating a richly tactile, nearly oppressive surface. Immediately beside the seated woman, at approximately the height of her head, an enormous, irregularly jagged hole has been violently broken through the otherwise featureless blue wall, its fractured edges exposing layers of crumbling white plaster, gray masonry, splintered structural material, and deep black cavities. Filling nearly the entire opening is a single gigantic, disturbingly realistic human eye, far larger than any anatomically possible eye, staring outward from the darkness behind the wall. Its immense iris is a luminous, richly textured emerald green, streaked with intricate radial fibers of yellow-green, dark forest green, and almost black, surrounding a perfectly round, dilated pupil that appears unnaturally deep. The eye's glossy corneal surface reflects a small, piercing point of white photographic light, while its slightly bloodshot sclera exhibits delicate branching crimson capillaries and subtle pearlescent gray shadows. Fleshy, faintly pink eyelids press against the rough interior edges of the broken opening, suggesting an enormous living presence concealed impossibly within the architecture, with no other part of its body visible. The eye appears utterly motionless, directed outward toward the viewer, conveying an unnerving impression of silent, patient observation. The composition is photographed almost straight-on, with a deliberately flat, frontal perspective, minimal spatial recession, and the wall forming a broad geometric plane behind the woman, emphasizing the surreal juxtaposition of her ordinary human proportions and the monstrous ocular presence. The framing is slightly asymmetrical, leaving substantial areas of uninterrupted blue wall and orange carpeting around the two subjects, creating an uncomfortable sensation of emptiness and confinement. The lighting is harsh, theatrical, and strangely artificial, resembling the direct flash of an old film camera combined with a weak, warm tungsten light source, producing brilliant highlights across the woman's pale skin and the wet surface of the eye, hard-edged shadows around the broken plaster, and pockets of nearly impenetrable blackness within the hole. The colors are extraordinarily vivid yet imperfectly reproduced, with almost electric cyan-blue walls, deep pumpkin-orange carpeting, intense magenta plaid, emerald-green iridescence, and cool, grayish flesh tones, their unnatural interaction suggesting the peculiar color processing of aged reversal film. The photograph exhibits exceptionally pronounced, coarse 35mm film grain, uneven pigment density, subtle halation around bright highlights, slightly crushed blacks, faint chromatic fringing, imperfect focus toward the edges, and delicate analog color contamination. Fine skin pores, individual carpet fibers, loose sweater threads, fractured plaster particles, and the moist, intricate biological textures of the giant eye remain disturbingly convincing beneath the gritty photographic surface. The overall image should feel like an authentic, inexplicably discovered photographic artifact rather than a polished digital composite: intensely colorful, claustrophobic, quietly grotesque, psychologically unsettling, and almost absurdly mundane, capturing a frozen moment in which a weary young woman and an impossible eye coexist in a room without either acknowledging the absurdity of the other. A haunting fusion of domestic surrealism, uncanny psychological horror, faded 1970s avant-garde cinema, high-contrast analog photography, deliberately flattened composition, rich material detail, and overwhelming, beautifully imperfect film grain.
-```
+~~~~
 
-## Generation facts
+## Settings
 
-```json
+~~~~json
 {
   "model": "MOSS-Image",
-  "variant": "SFT",
   "width": 896,
   "height": 1152,
   "seed": 546568162806724,
   "steps": 12,
   "cfg": 1.0,
   "sampler_name": "euler",
-  "scheduler": "simple"
+  "scheduler": "simple",
+  "variant": "SFT"
 }
-```
+~~~~
 
-LoRA files reported in source: `loramoss.safetensors`.
-
-Creator: **Zwergdvaerg** on reddit. Prompt evidence: `original-image-metadata`.
-
-Unspecified settings were not published or could not be recovered. Creator media rights are retained; attribution is not commercial reuse permission.
+LoRA: `loramoss.safetensors`

@@ -1,12 +1,12 @@
-# Airport security inspection of a time traveler suitcase
+# Airport inspection of a time traveler suitcase
 
-[Open interactive example](https://beatapi.io/prompts/moss-image/structured-layout-layout-3f7bb51d) · [Original post](https://x.com/plasm0/status/2112345071764804019)
+[Gallery](https://beatapi.io/prompts/moss-image/structured-layout-layout-3f7bb51d) · [Source](https://x.com/plasm0/status/2112345075023790242)
 
-![Airport security inspection of a time traveler suitcase](https://media.beatapi.io/prompt-gallery/moss-image/fa944816ec5cd0bb/image.webp)
+![Airport inspection of a time traveler suitcase](https://media.beatapi.io/prompt-gallery/moss-image/fa944816ec5cd0bb/image.webp)
 
 ## Prompt
 
-```json
+~~~~json
 {
   "artwork": {
     "type": "absurdist hidden-story photograph, a real documentary-style photo of an airport security bag inspection, extremely detailed and funny",
@@ -84,21 +84,14 @@
     "finish": "a sharp, detailed photo where every object can be studied, readable text on the boarding pass destination and the inspection tag"
   }
 }
-```
+~~~~
 
-## Generation facts
+## Settings
 
-```json
+~~~~json
 {
   "model": "MOSS-Image",
-  "variant": "Unknown",
   "width": 3168,
   "height": 2368
 }
-```
-
-Creator: **plasm0** on x. Prompt evidence: `same-author-thread`.
-
-[Original prompt](https://x.com/plasm0/status/2112345075023790242)
-
-Unspecified settings were not published or could not be recovered. Creator media rights are retained; attribution is not commercial reuse permission.
+~~~~

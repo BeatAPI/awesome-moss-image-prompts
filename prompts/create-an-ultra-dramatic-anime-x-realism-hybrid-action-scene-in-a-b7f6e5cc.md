@@ -1,12 +1,12 @@
 # Create an ultra-dramatic **anime x realism hybrid action scene** in a **cinematic
 
-[Open interactive example](https://beatapi.io/prompts/moss-image/create-an-ultra-dramatic-anime-x-realism-hybrid-action-scene-in-a-b7f6e5cc) · [Original post](https://www.reddit.com/r/StableDiffusion/comments/1x8wm25/first_time_using_comfyui_tried_moss/)
+[Gallery](https://beatapi.io/prompts/moss-image/create-an-ultra-dramatic-anime-x-realism-hybrid-action-scene-in-a-b7f6e5cc) · [Source](https://www.reddit.com/r/StableDiffusion/comments/1x8wm25/first_time_using_comfyui_tried_moss/)
 
 ![Create an ultra-dramatic **anime x realism hybrid action scene** in a **cinematic](https://media.beatapi.io/prompt-gallery/moss-image/250194c6e160720b/image.webp)
 
 ## Prompt
 
-```text
+~~~~text
 Create an ultra-dramatic **anime x realism hybrid action scene** in a **cinematic widescreen format**.
 
 The image should combine a **modern high-end anime-style illustrated magical girl** with a **real-world photorealistic city environment**, composited together seamlessly in a believable and visually explosive way.
@@ -40,30 +40,26 @@ The street should show realistic reflections, debris, and signs of battle. Cars 
 The final image should feel like a premium anime-realism hybrid action shot: explosive, dynamic, polished, and visually stunning.
 
 No text, no logo, no watermark.
-```
+~~~~
 
 ## Negative prompt
 
-```text
+~~~~text
 low quality, blurry, bad anatomy, extra limbs, extra fingers, duplicate character, weak compositing, anime background, painted city, CGI city, poor destruction, weak explosion, incorrect perspective, floating debris, body intersecting objects, bad hands, watermark, text, logo
-```
+~~~~
 
-## Generation facts
+## Settings
 
-```json
+~~~~json
 {
   "model": "MOSS-Image",
-  "variant": "SFT",
   "width": 2560,
   "height": 1088,
   "seed": 608061515507312,
   "steps": 50,
   "cfg": 3.0,
   "sampler_name": "euler",
-  "scheduler": "sgm_uniform"
+  "scheduler": "sgm_uniform",
+  "variant": "SFT"
 }
-```
-
-Creator: **Roorem10** on reddit. Prompt evidence: `original-image-metadata`.
-
-Unspecified settings were not published or could not be recovered. Creator media rights are retained; attribution is not commercial reuse permission.
+~~~~

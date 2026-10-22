@@ -1,12 +1,12 @@
 # Ingredient transparency poster for a health food brand
 
-[Open interactive example](https://beatapi.io/prompts/moss-image/4-5-aloha-radical-transparency-the-ingredients-fad9ef71) · [Original post](https://x.com/ting_/status/2111657812946473364)
+[Gallery](https://beatapi.io/prompts/moss-image/4-5-aloha-radical-transparency-the-ingredients-fad9ef71) · [Source](https://x.com/ting_/status/2111657816369107375)
 
 ![Ingredient transparency poster for a health food brand](https://media.beatapi.io/prompt-gallery/moss-image/0bec7e72abb790b9/image.webp)
 
 ## Prompt
 
-```text
+~~~~text
 生成一张高端健康食品品牌的成分透明化广告海报，竖版 4:5 构图。整体结合真实商业产品摄影、瑞士平面设计与食品科学信息图，像一张精密、克制的实验室样本分析海报。
 
 【背景与产品】
@@ -71,21 +71,14 @@ ADDED TO THE BLEND
 以灰白、乳白、草莓红为主色，木瓜橙色作为局部点缀。画面清爽、安静、精密，具有独立健康食品品牌的编辑式审美。保留产品周围的呼吸空间，让细线、微距照片与小字共同构成完整的成分透明化叙事。
 
 不要手机界面、返回按钮、放大图标、刷新图标、水印、人物、手、装饰性绿叶、夸张飞溅、卡通效果、厚重边框、鲜艳背景或电商促销元素。
-```
+~~~~
 
-## Generation facts
+## Settings
 
-```json
+~~~~json
 {
   "model": "MOSS-Image",
-  "variant": "Unknown",
   "width": 880,
   "height": 1184
 }
-```
-
-Creator: **ting_** on x. Prompt evidence: `same-author-thread`.
-
-[Original prompt](https://x.com/ting_/status/2111657816369107375)
-
-Unspecified settings were not published or could not be recovered. Creator media rights are retained; attribution is not commercial reuse permission.
+~~~~
