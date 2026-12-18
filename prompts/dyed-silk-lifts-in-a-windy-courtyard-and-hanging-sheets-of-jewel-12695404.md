@@ -1,6 +1,6 @@
 # Dyed silk lifts in a windy courtyard, and hanging sheets of jewel
 
-[Gallery](https://beatapi.io/prompts/moss-image/dyed-silk-lifts-in-a-windy-courtyard-and-hanging-sheets-of-jewel-12695404) · [Source](https://x.com/TraffAlex/status/2112934497620492685)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112934497620492685) · [All Prompts](./README.md)
 
 ![Dyed silk lifts in a windy courtyard, and hanging sheets of jewel](https://media.beatapi.io/prompt-gallery/moss-image/776c90eeac4b4cc7/image.webp)
 

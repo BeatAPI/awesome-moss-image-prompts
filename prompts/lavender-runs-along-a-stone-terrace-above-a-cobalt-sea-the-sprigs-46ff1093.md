@@ -1,6 +1,6 @@
 # Lavender terrace above a cobalt sea
 
-[Gallery](https://beatapi.io/prompts/moss-image/lavender-runs-along-a-stone-terrace-above-a-cobalt-sea-the-sprigs-46ff1093) · [Source](https://x.com/TraffAlex/status/2111552642405044578)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111552642405044578) · [All Prompts](./README.md)
 
 ![Lavender terrace above a cobalt sea](https://media.beatapi.io/prompt-gallery/moss-image/c2082bdd25777161/image.webp)
 

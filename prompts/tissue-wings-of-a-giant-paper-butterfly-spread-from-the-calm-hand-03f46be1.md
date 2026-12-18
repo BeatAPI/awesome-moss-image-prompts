@@ -1,6 +1,6 @@
 # Paper butterfly wings in a fashion portrait
 
-[Gallery](https://beatapi.io/prompts/moss-image/tissue-wings-of-a-giant-paper-butterfly-spread-from-the-calm-hand-03f46be1) · [Source](https://x.com/TraffAlex/status/2111881696631050709)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111881696631050709) · [All Prompts](./README.md)
 
 ![Paper butterfly wings in a fashion portrait](https://media.beatapi.io/prompt-gallery/moss-image/516bc2f5c5fd3804/image.webp)
 

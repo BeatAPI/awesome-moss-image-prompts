@@ -1,6 +1,6 @@
 # Green river between red canyon walls
 
-[Gallery](https://beatapi.io/prompts/moss-image/red-rock-walls-hold-a-single-green-river-at-sunrise-the-canyon-7599f84d) · [Source](https://x.com/TraffAlex/status/2111900775039271308)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111900775039271308) · [All Prompts](./README.md)
 
 ![Green river between red canyon walls](https://media.beatapi.io/prompt-gallery/moss-image/88dae7f0f50705ab/image.webp)
 

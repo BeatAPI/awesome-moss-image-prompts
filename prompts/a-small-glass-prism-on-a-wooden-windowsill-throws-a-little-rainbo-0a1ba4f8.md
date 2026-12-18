@@ -1,6 +1,6 @@
 # Glass prism casting a rainbow on a windowsill
 
-[Gallery](https://beatapi.io/prompts/moss-image/a-small-glass-prism-on-a-wooden-windowsill-throws-a-little-rainbo-0a1ba4f8) · [Source](https://x.com/TraffAlex/status/2111900775039271308)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111900775039271308) · [All Prompts](./README.md)
 
 ![Glass prism casting a rainbow on a windowsill](https://media.beatapi.io/prompt-gallery/moss-image/21898a262d59a850/image.webp)
 

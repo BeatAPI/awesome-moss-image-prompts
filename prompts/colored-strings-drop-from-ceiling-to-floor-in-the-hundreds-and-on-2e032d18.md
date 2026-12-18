@@ -1,6 +1,6 @@
 # Colored strings drop from ceiling to floor in the hundreds, and only
 
-[Gallery](https://beatapi.io/prompts/moss-image/colored-strings-drop-from-ceiling-to-floor-in-the-hundreds-and-on-2e032d18) · [Source](https://x.com/TraffAlex/status/2112580497863835828)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112580497863835828) · [All Prompts](./README.md)
 
 ![Colored strings drop from ceiling to floor in the hundreds, and only](https://media.beatapi.io/prompt-gallery/moss-image/b7a70cc02a0d7fd9/image.webp)
 

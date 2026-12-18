@@ -1,6 +1,6 @@
 # Vintage televisions stacked into a color tower
 
-[Gallery](https://beatapi.io/prompts/moss-image/solid-fields-of-color-glow-from-a-tower-of-vintage-televisions-st-d62d8394) · [Source](https://x.com/TraffAlex/status/2112934497620492685)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112934497620492685) · [All Prompts](./README.md)
 
 ![Vintage televisions stacked into a color tower](https://media.beatapi.io/prompt-gallery/moss-image/b13304dc8aea8de8/image.webp)
 

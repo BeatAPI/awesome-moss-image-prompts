@@ -1,6 +1,6 @@
 # A long stem of blue delphinium crosses the frame in the calm
 
-[Gallery](https://beatapi.io/prompts/moss-image/a-long-stem-of-blue-delphinium-crosses-the-frame-in-the-calm-9c6049ac) · [Source](https://x.com/TraffAlex/status/2112211926327431592)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112211926327431592) · [All Prompts](./README.md)
 
 ![A long stem of blue delphinium crosses the frame in the calm](https://media.beatapi.io/prompt-gallery/moss-image/acb1ecd34df58724/image.webp)
 

@@ -1,6 +1,6 @@
 # Cornflowers and poppies crowd the arms of a beautiful young woman with
 
-[Gallery](https://beatapi.io/prompts/moss-image/cornflowers-and-poppies-crowd-the-arms-of-a-beautiful-young-woman-aca638d6) · [Source](https://x.com/TraffAlex/status/2112554054949704171)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112554054949704171) · [All Prompts](./README.md)
 
 ![Cornflowers and poppies crowd the arms of a beautiful young woman with](https://media.beatapi.io/prompt-gallery/moss-image/92cce8544f4720e7/image.webp)
 

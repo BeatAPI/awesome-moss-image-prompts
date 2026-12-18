@@ -1,6 +1,6 @@
 # Pink coral beneath clear lagoon water
 
-[Gallery](https://beatapi.io/prompts/moss-image/clear-lagoon-water-shows-a-field-of-pink-coral-spread-below-like-b1871f76) · [Source](https://x.com/TraffAlex/status/2111552642405044578)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111552642405044578) · [All Prompts](./README.md)
 
 ![Pink coral beneath clear lagoon water](https://media.beatapi.io/prompt-gallery/moss-image/6c488e5801b9d3f5/image.webp)
 

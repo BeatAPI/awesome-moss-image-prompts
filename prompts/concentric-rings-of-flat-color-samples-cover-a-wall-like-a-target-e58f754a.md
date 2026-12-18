@@ -1,6 +1,6 @@
 # Concentric rings of color samples
 
-[Gallery](https://beatapi.io/prompts/moss-image/concentric-rings-of-flat-color-samples-cover-a-wall-like-a-target-e58f754a) · [Source](https://x.com/TraffAlex/status/2112934497620492685)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112934497620492685) · [All Prompts](./README.md)
 
 ![Concentric rings of color samples](https://media.beatapi.io/prompt-gallery/moss-image/a31c4f3e90357205/image.webp)
 

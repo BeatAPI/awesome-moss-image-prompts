@@ -1,6 +1,6 @@
 # Small bowls of pure pigment surround a beautiful young woman kneeling on
 
-[Gallery](https://beatapi.io/prompts/moss-image/small-bowls-of-pure-pigment-surround-a-beautiful-young-woman-knee-2fdbe14e) · [Source](https://x.com/TraffAlex/status/2112552193396006992)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112552193396006992) · [All Prompts](./README.md)
 
 ![Small bowls of pure pigment surround a beautiful young woman kneeling on](https://media.beatapi.io/prompt-gallery/moss-image/ff56c19ed2db8a5c/image.webp)
 

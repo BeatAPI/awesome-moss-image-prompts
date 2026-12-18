@@ -1,6 +1,6 @@
 # Apricot silk drapes a beautiful young woman with loose brown hair as
 
-[Gallery](https://beatapi.io/prompts/moss-image/apricot-silk-drapes-a-beautiful-young-woman-with-loose-brown-hair-24840af8) · [Source](https://x.com/TraffAlex/status/2112214534182084642)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112214534182084642) · [All Prompts](./README.md)
 
 ![Apricot silk drapes a beautiful young woman with loose brown hair as](https://media.beatapi.io/prompt-gallery/moss-image/1706618486aad052/image.webp)
 

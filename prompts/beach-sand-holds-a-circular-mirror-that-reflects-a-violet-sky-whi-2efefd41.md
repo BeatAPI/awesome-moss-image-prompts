@@ -1,6 +1,6 @@
 # Circular mirror on a quiet beach
 
-[Gallery](https://beatapi.io/prompts/moss-image/beach-sand-holds-a-circular-mirror-that-reflects-a-violet-sky-whi-2efefd41) · [Source](https://x.com/TraffAlex/status/2112580497863835828)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112580497863835828) · [All Prompts](./README.md)
 
 ![Circular mirror on a quiet beach](https://media.beatapi.io/prompt-gallery/moss-image/f9c012f3892d2436/image.webp)
 

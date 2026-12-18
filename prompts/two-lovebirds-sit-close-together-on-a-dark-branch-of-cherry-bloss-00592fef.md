@@ -1,6 +1,6 @@
 # Lovebirds beneath cherry blossoms
 
-[Gallery](https://beatapi.io/prompts/moss-image/two-lovebirds-sit-close-together-on-a-dark-branch-of-cherry-bloss-00592fef) · [Source](https://x.com/TraffAlex/status/2111581214695969233)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111581214695969233) · [All Prompts](./README.md)
 
 ![Lovebirds beneath cherry blossoms](https://media.beatapi.io/prompt-gallery/moss-image/6eab625fcb84cc55/image.webp)
 

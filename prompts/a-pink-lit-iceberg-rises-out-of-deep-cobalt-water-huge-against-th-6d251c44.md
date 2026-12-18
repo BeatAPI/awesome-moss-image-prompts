@@ -1,6 +1,6 @@
 # Pink iceberg in cobalt water
 
-[Gallery](https://beatapi.io/prompts/moss-image/a-pink-lit-iceberg-rises-out-of-deep-cobalt-water-huge-against-th-6d251c44) · [Source](https://x.com/TraffAlex/status/2111900775039271308)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111900775039271308) · [All Prompts](./README.md)
 
 ![Pink iceberg in cobalt water](https://media.beatapi.io/prompt-gallery/moss-image/696486164a9c9bf2/image.webp)
 

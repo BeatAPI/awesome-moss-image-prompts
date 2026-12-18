@@ -1,6 +1,6 @@
 # Giant fruit sculptures in a colorful garden
 
-[Gallery](https://beatapi.io/prompts/moss-image/matte-fruit-sculptures-the-size-of-benches-fill-a-garden-in-lime-751ba9a5) · [Source](https://x.com/TraffAlex/status/2112934497620492685)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112934497620492685) · [All Prompts](./README.md)
 
 ![Giant fruit sculptures in a colorful garden](https://media.beatapi.io/prompt-gallery/moss-image/8f0120e18766409d/image.webp)
 

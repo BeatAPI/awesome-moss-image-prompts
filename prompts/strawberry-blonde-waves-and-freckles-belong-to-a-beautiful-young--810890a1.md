@@ -1,6 +1,6 @@
 # Strawberry-blonde waves and freckles belong to a beautiful young woman in a
 
-[Gallery](https://beatapi.io/prompts/moss-image/strawberry-blonde-waves-and-freckles-belong-to-a-beautiful-young--810890a1) · [Source](https://x.com/TraffAlex/status/2111535406437093881)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111535406437093881) · [All Prompts](./README.md)
 
 ![Strawberry-blonde waves and freckles belong to a beautiful young woman in a](https://media.beatapi.io/prompt-gallery/moss-image/ebc190a5854f2a50/image.webp)
 

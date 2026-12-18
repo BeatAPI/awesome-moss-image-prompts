@@ -1,6 +1,6 @@
 # Soap bubble holding a miniature world
 
-[Gallery](https://beatapi.io/prompts/moss-image/a-soap-bubble-rests-on-a-white-flower-and-holds-a-whole-d605db6b) · [Source](https://x.com/TraffAlex/status/2111900775039271308)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111900775039271308) · [All Prompts](./README.md)
 
 ![Soap bubble holding a miniature world](https://media.beatapi.io/prompt-gallery/moss-image/5b7d1a4257bfd965/image.webp)
 

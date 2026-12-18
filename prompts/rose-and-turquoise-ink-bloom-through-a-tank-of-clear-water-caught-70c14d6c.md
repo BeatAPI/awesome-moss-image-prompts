@@ -1,6 +1,6 @@
 # Rose and turquoise ink in clear water
 
-[Gallery](https://beatapi.io/prompts/moss-image/rose-and-turquoise-ink-bloom-through-a-tank-of-clear-water-caught-70c14d6c) · [Source](https://x.com/TraffAlex/status/2111892312615711054)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111892312615711054) · [All Prompts](./README.md)
 
 ![Rose and turquoise ink in clear water](https://media.beatapi.io/prompt-gallery/moss-image/35853a2899600095/image.webp)
 

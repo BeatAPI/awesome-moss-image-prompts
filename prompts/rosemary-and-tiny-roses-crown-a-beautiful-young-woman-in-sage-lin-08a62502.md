@@ -1,6 +1,6 @@
 # Rosemary and tiny roses crown a beautiful young woman in sage linen
 
-[Gallery](https://beatapi.io/prompts/moss-image/rosemary-and-tiny-roses-crown-a-beautiful-young-woman-in-sage-lin-08a62502) · [Source](https://x.com/TraffAlex/status/2112913527199392074)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112913527199392074) · [All Prompts](./README.md)
 
 ![Rosemary and tiny roses crown a beautiful young woman in sage linen](https://media.beatapi.io/prompt-gallery/moss-image/4f41db8b4e33be19/image.webp)
 

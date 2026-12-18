@@ -1,6 +1,6 @@
 # Tea fields across a green ridge
 
-[Gallery](https://beatapi.io/prompts/moss-image/electric-green-tea-plants-swirl-over-a-ridge-the-rows-glossy-and-49ff4043) · [Source](https://x.com/TraffAlex/status/2111552642405044578)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111552642405044578) · [All Prompts](./README.md)
 
 ![Tea fields across a green ridge](https://media.beatapi.io/prompt-gallery/moss-image/383acb30742bfe7f/image.webp)
 

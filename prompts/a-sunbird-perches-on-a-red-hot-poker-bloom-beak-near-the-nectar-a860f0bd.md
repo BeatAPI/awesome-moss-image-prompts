@@ -1,6 +1,6 @@
 # Sunbird beside a red-hot poker bloom
 
-[Gallery](https://beatapi.io/prompts/moss-image/a-sunbird-perches-on-a-red-hot-poker-bloom-beak-near-the-nectar-a860f0bd) · [Source](https://x.com/TraffAlex/status/2111581214695969233)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111581214695969233) · [All Prompts](./README.md)
 
 ![Sunbird beside a red-hot poker bloom](https://media.beatapi.io/prompt-gallery/moss-image/98266bcc311beea6/image.webp)
 

@@ -1,6 +1,6 @@
 # Orange blossom against a pale wall
 
-[Gallery](https://beatapi.io/prompts/moss-image/orange-blossom-crowds-the-frame-a-flowering-branch-leaned-against-71c17d88) · [Source](https://x.com/TraffAlex/status/2111572889984000163)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111572889984000163) · [All Prompts](./README.md)
 
 ![Orange blossom against a pale wall](https://media.beatapi.io/prompt-gallery/moss-image/0b66f4e2b2811bd5/image.webp)
 

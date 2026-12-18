@@ -1,6 +1,6 @@
 # Seated on a mint chair, a beautiful young woman wears an emerald
 
-[Gallery](https://beatapi.io/prompts/moss-image/seated-on-a-mint-chair-a-beautiful-young-woman-wears-an-emerald-c904c2ee) · [Source](https://x.com/TraffAlex/status/2111534798636564679)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111534798636564679) · [All Prompts](./README.md)
 
 ![Seated on a mint chair, a beautiful young woman wears an emerald](https://media.beatapi.io/prompt-gallery/moss-image/a7d4a3c96aaca0d6/image.webp)
 

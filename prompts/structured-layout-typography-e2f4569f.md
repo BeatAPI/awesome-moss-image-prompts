@@ -1,6 +1,6 @@
 # Detective corkboard about a world-controlling pigeon
 
-[Gallery](https://beatapi.io/prompts/moss-image/structured-layout-typography-e2f4569f) · [Source](https://x.com/plasm0/status/2112341502009700801)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@plasm0](https://x.com/plasm0/status/2112341502009700801) · [All Prompts](./README.md)
 
 ![Detective corkboard about a world-controlling pigeon](https://media.beatapi.io/prompt-gallery/moss-image/7dc84b8084833f2a/image.webp)
 

@@ -1,6 +1,6 @@
 # Floating circle of powdered pigment
 
-[Gallery](https://beatapi.io/prompts/moss-image/powdered-pigment-hangs-in-a-loose-circle-lifted-by-a-soft-current-ceda51a4) · [Source](https://x.com/TraffAlex/status/2111892312615711054)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111892312615711054) · [All Prompts](./README.md)
 
 ![Floating circle of powdered pigment](https://media.beatapi.io/prompt-gallery/moss-image/3a39ef49d67e0a75/image.webp)
 

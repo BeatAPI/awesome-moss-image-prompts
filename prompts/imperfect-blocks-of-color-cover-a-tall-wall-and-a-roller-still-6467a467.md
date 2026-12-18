@@ -1,6 +1,6 @@
 # Imperfect blocks of color cover a tall wall, and a roller still
 
-[Gallery](https://beatapi.io/prompts/moss-image/imperfect-blocks-of-color-cover-a-tall-wall-and-a-roller-still-6467a467) · [Source](https://x.com/TraffAlex/status/2112580497863835828)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112580497863835828) · [All Prompts](./README.md)
 
 ![Imperfect blocks of color cover a tall wall, and a roller still](https://media.beatapi.io/prompt-gallery/moss-image/84b8d5c0500d28e4/image.webp)
 

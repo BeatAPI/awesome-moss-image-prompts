@@ -1,6 +1,6 @@
 # Mounds of raw pigment form a courtyard stair in ochre, cobalt, and
 
-[Gallery](https://beatapi.io/prompts/moss-image/mounds-of-raw-pigment-form-a-courtyard-stair-in-ochre-cobalt-and-13acdee3) · [Source](https://x.com/TraffAlex/status/2111892312615711054)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111892312615711054) · [All Prompts](./README.md)
 
 ![Mounds of raw pigment form a courtyard stair in ochre, cobalt, and](https://media.beatapi.io/prompt-gallery/moss-image/13a462302c545126/image.webp)
 

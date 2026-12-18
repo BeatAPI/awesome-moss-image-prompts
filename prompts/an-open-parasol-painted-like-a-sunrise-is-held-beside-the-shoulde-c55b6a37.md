@@ -1,6 +1,6 @@
 # An open parasol painted like a sunrise is held beside the shoulder
 
-[Gallery](https://beatapi.io/prompts/moss-image/an-open-parasol-painted-like-a-sunrise-is-held-beside-the-shoulde-c55b6a37) · [Source](https://x.com/TraffAlex/status/2111870482572013765)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111870482572013765) · [All Prompts](./README.md)
 
 ![An open parasol painted like a sunrise is held beside the shoulder](https://media.beatapi.io/prompt-gallery/moss-image/e83a6d3f8361886e/image.webp)
 

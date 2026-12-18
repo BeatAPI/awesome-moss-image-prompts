@@ -1,6 +1,6 @@
 # Lilac-breasted roller above red sorghum
 
-[Gallery](https://beatapi.io/prompts/moss-image/a-lilac-breasted-roller-lifts-over-a-field-of-red-sorghum-with-bo-b12d25f3) · [Source](https://x.com/TraffAlex/status/2111581214695969233)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111581214695969233) · [All Prompts](./README.md)
 
 ![Lilac-breasted roller above red sorghum](https://media.beatapi.io/prompt-gallery/moss-image/275a5c3db4b0064d/image.webp)
 

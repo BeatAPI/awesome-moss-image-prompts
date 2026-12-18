@@ -1,6 +1,6 @@
 # Giant soap bubble in soft light
 
-[Gallery](https://beatapi.io/prompts/moss-image/soap-film-swells-from-a-standing-wand-into-a-giant-bubble-that-f4cae3ce) · [Source](https://x.com/TraffAlex/status/2112580497863835828)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112580497863835828) · [All Prompts](./README.md)
 
 ![Giant soap bubble in soft light](https://media.beatapi.io/prompt-gallery/moss-image/f41418a35eab49cf/image.webp)
 

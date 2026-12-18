@@ -1,6 +1,6 @@
 # A single red rose under a glass cloche is held at the
 
-[Gallery](https://beatapi.io/prompts/moss-image/a-single-red-rose-under-a-glass-cloche-is-held-at-the-563b1284) · [Source](https://x.com/TraffAlex/status/2112218156768915726)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112218156768915726) · [All Prompts](./README.md)
 
 ![A single red rose under a glass cloche is held at the](https://media.beatapi.io/prompt-gallery/moss-image/82150d5e90f3436e/image.webp)
 

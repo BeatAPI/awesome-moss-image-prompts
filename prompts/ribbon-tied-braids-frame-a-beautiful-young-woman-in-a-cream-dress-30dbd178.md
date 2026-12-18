@@ -1,6 +1,6 @@
 # Ribbon-tied braids frame a beautiful young woman in a cream dress as
 
-[Gallery](https://beatapi.io/prompts/moss-image/ribbon-tied-braids-frame-a-beautiful-young-woman-in-a-cream-dress-30dbd178) · [Source](https://x.com/TraffAlex/status/2111868491493994676)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111868491493994676) · [All Prompts](./README.md)
 
 ![Ribbon-tied braids frame a beautiful young woman in a cream dress as](https://media.beatapi.io/prompt-gallery/moss-image/0a938b6d4137427c/image.webp)
 

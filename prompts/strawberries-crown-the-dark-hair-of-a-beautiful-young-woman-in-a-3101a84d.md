@@ -1,6 +1,6 @@
 # Strawberries crown the dark hair of a beautiful young woman in a
 
-[Gallery](https://beatapi.io/prompts/moss-image/strawberries-crown-the-dark-hair-of-a-beautiful-young-woman-in-a-3101a84d) · [Source](https://x.com/TraffAlex/status/2112912764335272433)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112912764335272433) · [All Prompts](./README.md)
 
 ![Strawberries crown the dark hair of a beautiful young woman in a](https://media.beatapi.io/prompt-gallery/moss-image/be0c68dd6e138761/image.webp)
 

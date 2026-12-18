@@ -1,6 +1,6 @@
 # Colonnade framing a different sky in every arch
 
-[Gallery](https://beatapi.io/prompts/moss-image/each-stone-arch-of-a-colonnade-frames-a-different-sky-cobalt-in-82bc1ebd) · [Source](https://x.com/TraffAlex/status/2111572889984000163)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111572889984000163) · [All Prompts](./README.md)
 
 ![Colonnade framing a different sky in every arch](https://media.beatapi.io/prompt-gallery/moss-image/ddd904a37df78ade/image.webp)
 

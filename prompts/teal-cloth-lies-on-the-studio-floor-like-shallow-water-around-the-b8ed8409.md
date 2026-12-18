@@ -1,6 +1,6 @@
 # Teal cloth lies on the studio floor like shallow water around the
 
-[Gallery](https://beatapi.io/prompts/moss-image/teal-cloth-lies-on-the-studio-floor-like-shallow-water-around-the-b8ed8409) · [Source](https://x.com/TraffAlex/status/2112551145457475732)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112551145457475732) · [All Prompts](./README.md)
 
 ![Teal cloth lies on the studio floor like shallow water around the](https://media.beatapi.io/prompt-gallery/moss-image/af360222f99ac56d/image.webp)
 

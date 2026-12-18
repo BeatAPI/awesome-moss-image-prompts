@@ -1,6 +1,6 @@
 # Colorful microbial colonies in a Petri dish
 
-[Gallery](https://beatapi.io/prompts/moss-image/photo-a-real-top-down-macro-photograph-of-a-real-laboratory-petri-7265eab4) · [Source](https://x.com/plasm0/status/2112621221867348016)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@plasm0](https://x.com/plasm0/status/2112621221867348016) · [All Prompts](./README.md)
 
 ![Colorful microbial colonies in a Petri dish](https://media.beatapi.io/prompt-gallery/moss-image/5e5e0c5263ed8c1b/image.webp)
 

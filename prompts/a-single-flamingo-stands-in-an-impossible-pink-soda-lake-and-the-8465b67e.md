@@ -1,6 +1,6 @@
 # Flamingo on a pink soda lake
 
-[Gallery](https://beatapi.io/prompts/moss-image/a-single-flamingo-stands-in-an-impossible-pink-soda-lake-and-the-8465b67e) · [Source](https://x.com/TraffAlex/status/2111581214695969233)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111581214695969233) · [All Prompts](./README.md)
 
 ![Flamingo on a pink soda lake](https://media.beatapi.io/prompt-gallery/moss-image/2ac518a9127e4fd1/image.webp)
 

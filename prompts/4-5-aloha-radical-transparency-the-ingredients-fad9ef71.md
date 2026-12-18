@@ -1,6 +1,6 @@
 # Ingredient transparency poster for a health food brand
 
-[Gallery](https://beatapi.io/prompts/moss-image/4-5-aloha-radical-transparency-the-ingredients-fad9ef71) · [Source](https://x.com/ting_/status/2111657816369107375)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@ting_](https://x.com/ting_/status/2111657816369107375) · [All Prompts](./README.md)
 
 ![Ingredient transparency poster for a health food brand](https://media.beatapi.io/prompt-gallery/moss-image/0bec7e72abb790b9/image.webp)
 

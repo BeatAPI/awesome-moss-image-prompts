@@ -1,6 +1,6 @@
 # Contribute a MOSS-Image example
 
-Include the original creator post URL, a complete prompt, its matching image, and explicit evidence that MOSS-Image made the result. Prompts in the same creator's thread, embedded original-image ComfyUI metadata, and public Civitai or Hugging Face generation metadata are accepted when the mapping can be checked. Include every required reference image; exclude cases whose reference inputs are missing. Retain known Base/SFT, LoRA and sampling details; leave missing settings unspecified.
+Include the original creator post URL, a complete prompt, its matching image, and explicit evidence that MOSS-Image made the result. Prompts in the same creator's thread, embedded original-image ComfyUI metadata, and public Hugging Face generation metadata are accepted when the mapping can be checked. Include every required reference image; exclude cases whose reference inputs are missing. Retain known Base/SFT, LoRA and sampling details; leave missing settings unspecified.
 
 Do not submit promptless showcases, reconstructed prompts described as originals, mixed-model images without identifying the MOSS output, reposts, duplicate prompt variants, or private material. Include applicable licenses or permission when available; do not infer commercial permission from a public post.
 

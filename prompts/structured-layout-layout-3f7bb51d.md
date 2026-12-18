@@ -1,6 +1,6 @@
 # Airport inspection of a time traveler suitcase
 
-[Gallery](https://beatapi.io/prompts/moss-image/structured-layout-layout-3f7bb51d) · [Source](https://x.com/plasm0/status/2112345075023790242)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@plasm0](https://x.com/plasm0/status/2112345075023790242) · [All Prompts](./README.md)
 
 ![Airport inspection of a time traveler suitcase](https://media.beatapi.io/prompt-gallery/moss-image/fa944816ec5cd0bb/image.webp)
 
