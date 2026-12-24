@@ -8,7 +8,7 @@
 
 精选 **58 组来自 X 创作者的 MOSS-Image 真实图片与完整提示词**，涵盖海报设计、人像时尚、自然摄影、建筑空间、插画与电影感场景。由 [BeatAPI](https://beatapi.io/zh/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) 整理。
 
-**[在线提示词画廊](https://beatapi.io/zh/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts)** · **[价格方案](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts)** · **[API 文档](https://docs.beatapi.io/quick-guide)** · **[English](./README.md)** · **[全部 58 条提示词](./prompts/README.md)**
+**[在线提示词画廊](https://beatapi.io/zh/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts)** · **[价格方案](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts)** · **[API 文档](https://beatapi.io/docs/quick-guide)** · **[English](./README.md)** · **[全部 58 条提示词](./prompts/README.md)**
 
 **分类浏览：** [设计 (2)](./prompts/categories/design.md) · [人像 (26)](./prompts/categories/portrait.md) · [自然 (13)](./prompts/categories/nature.md) · [建筑 (1)](./prompts/categories/architecture.md) · [插画 (1)](./prompts/categories/illustration.md) · [创意 (15)](./prompts/categories/creative.md)
 

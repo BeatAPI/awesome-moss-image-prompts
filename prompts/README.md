@@ -1,6 +1,6 @@
 # All 58 MOSS-Image prompts
 
-[Live Prompt Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [Visual Grid](../README.md) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [API Docs](https://docs.beatapi.io/quick-guide)
+[Live Prompt Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [Visual Grid](../README.md) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)
 
 | Collection | Examples |
 | --- | ---: |

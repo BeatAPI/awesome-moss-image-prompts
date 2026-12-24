@@ -14,7 +14,7 @@ GALLERY_EN = f'https://beatapi.io/moss-image-prompts?{UTM}'
 GALLERY_ZH = f'https://beatapi.io/zh/moss-image-prompts?{UTM}'
 PRICING_EN = f'https://beatapi.io/pricing?{UTM}'
 PRICING_ZH = f'https://beatapi.io/zh/pricing?{UTM}'
-DOCS_URL = 'https://docs.beatapi.io/quick-guide'
+DOCS_URL = 'https://beatapi.io/docs/quick-guide'
 
 CATEGORIES = {
     'design': ('Posters & graphic design', '海报与平面设计', 'Design', '设计'),

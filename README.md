@@ -8,7 +8,7 @@
 
 **58 verified X-sourced MOSS-Image examples with full images, complete prompts, and generation settings.** Curated by [BeatAPI](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts).
 
-**[Live Prompt Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts)** · **[API Docs](https://docs.beatapi.io/quick-guide)** · **[中文](./README.zh-CN.md)** · **[All 58 Prompts](./prompts/README.md)**
+**[Live Prompt Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts)** · **[API Docs](https://beatapi.io/docs/quick-guide)** · **[中文](./README.zh-CN.md)** · **[All 58 Prompts](./prompts/README.md)**
 
 **Categories:** [Design (2)](./prompts/categories/design.md) · [Portrait (26)](./prompts/categories/portrait.md) · [Nature (13)](./prompts/categories/nature.md) · [Architecture (1)](./prompts/categories/architecture.md) · [Illustration (1)](./prompts/categories/illustration.md) · [Creative (15)](./prompts/categories/creative.md)
 
