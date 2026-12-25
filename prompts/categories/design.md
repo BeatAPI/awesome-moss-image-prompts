@@ -1,6 +1,6 @@
 # Posters & graphic design
 
-[All 58 prompts](../README.md) · [Home](../../README.md) · [Live Prompt Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts)
+[All 58 prompts](../README.md) · [Home](../../README.md) · [Live Prompt Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts)
 
 ### 1. Ingredient transparency poster for a health food brand
 
@@ -80,7 +80,7 @@ ADDED TO THE BLEND
 
 </details>
 
-**[@ting_](https://x.com/ting_/status/2111657816369107375)** · [Prompt Detail](../4-5-aloha-radical-transparency-the-ingredients-fad9ef71.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 880 × 1184
+**[@ting_](https://x.com/ting_/status/2111657816369107375)** · [Prompt Detail](../4-5-aloha-radical-transparency-the-ingredients-fad9ef71.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 880 × 1184
 
 ---
 
@@ -192,6 +192,6 @@ ADDED TO THE BLEND
 
 </details>
 
-**[@plasm0](https://x.com/plasm0/status/2112341502009700801)** · [Prompt Detail](../structured-layout-typography-e2f4569f.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 2368 × 3168
+**[@plasm0](https://x.com/plasm0/status/2112341502009700801)** · [Prompt Detail](../structured-layout-typography-e2f4569f.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 2368 × 3168
 
 ---

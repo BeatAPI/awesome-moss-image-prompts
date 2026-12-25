@@ -1,6 +1,6 @@
 # Portraits & fashion
 
-[All 58 prompts](../README.md) · [Home](../../README.md) · [Live Prompt Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts)
+[All 58 prompts](../README.md) · [Home](../../README.md) · [Live Prompt Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts)
 
 ### 1. Paper butterfly wings in a fashion portrait
 
@@ -17,7 +17,7 @@ Tissue wings of a giant paper butterfly spread from the calm hands of a beautifu
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111881696631050709)** · [Prompt Detail](../tissue-wings-of-a-giant-paper-butterfly-spread-from-the-calm-hand-03f46be1.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2111881696631050709)** · [Prompt Detail](../tissue-wings-of-a-giant-paper-butterfly-spread-from-the-calm-hand-03f46be1.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -36,7 +36,7 @@ Glass fishing floats cluster against the waist of a beautiful young woman with d
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111869204294996392)** · [Prompt Detail](../glass-fishing-floats-cluster-against-the-waist-of-a-beautiful-you-2924af12.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2111869204294996392)** · [Prompt Detail](../glass-fishing-floats-cluster-against-the-waist-of-a-beautiful-you-2924af12.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -55,7 +55,7 @@ Rosemary and tiny roses crown a beautiful young woman in sage linen, and she hol
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112913527199392074)** · [Prompt Detail](../rosemary-and-tiny-roses-crown-a-beautiful-young-woman-in-sage-lin-08a62502.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2112913527199392074)** · [Prompt Detail](../rosemary-and-tiny-roses-crown-a-beautiful-young-woman-in-sage-lin-08a62502.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -74,7 +74,7 @@ Silk flowers spill from a straw hat on a beautiful young woman with freckles, ch
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111873799628996678)** · [Prompt Detail](../silk-flowers-spill-from-a-straw-hat-on-a-beautiful-young-woman-320d2ef4.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2111873799628996678)** · [Prompt Detail](../silk-flowers-spill-from-a-straw-hat-on-a-beautiful-young-woman-320d2ef4.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -93,7 +93,7 @@ Small bowls of pure pigment surround a beautiful young woman kneeling on the stu
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112552193396006992)** · [Prompt Detail](../small-bowls-of-pure-pigment-surround-a-beautiful-young-woman-knee-2fdbe14e.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2112552193396006992)** · [Prompt Detail](../small-bowls-of-pure-pigment-surround-a-beautiful-young-woman-knee-2fdbe14e.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -112,7 +112,7 @@ Ribbon-tied braids frame a beautiful young woman in a cream dress as she holds a
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111868491493994676)** · [Prompt Detail](../ribbon-tied-braids-frame-a-beautiful-young-woman-in-a-cream-dress-30dbd178.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2111868491493994676)** · [Prompt Detail](../ribbon-tied-braids-frame-a-beautiful-young-woman-in-a-cream-dress-30dbd178.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -131,7 +131,7 @@ Strawberries crown the dark hair of a beautiful young woman in a white slip, sea
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112912764335272433)** · [Prompt Detail](../strawberries-crown-the-dark-hair-of-a-beautiful-young-woman-in-a-3101a84d.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2112912764335272433)** · [Prompt Detail](../strawberries-crown-the-dark-hair-of-a-beautiful-young-woman-in-a-3101a84d.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -150,7 +150,7 @@ Jewel-silk patches cover the coat of a beautiful young woman with wavy chestnut 
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112212410333286639)** · [Prompt Detail](../jewel-silk-patches-cover-the-coat-of-a-beautiful-young-woman-with-353cdaf3.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2112212410333286639)** · [Prompt Detail](../jewel-silk-patches-cover-the-coat-of-a-beautiful-young-woman-with-353cdaf3.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -169,7 +169,7 @@ Pink tulle surrounds a beautiful young woman with pale blonde hair, silver shoes
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112914789076701411)** · [Prompt Detail](../pink-tulle-surrounds-a-beautiful-young-woman-with-pale-blonde-hai-aa83f028.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2112914789076701411)** · [Prompt Detail](../pink-tulle-surrounds-a-beautiful-young-woman-with-pale-blonde-hai-aa83f028.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -188,7 +188,7 @@ A single red rose under a glass cloche is held at the chest of a beautiful young
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112218156768915726)** · [Prompt Detail](../a-single-red-rose-under-a-glass-cloche-is-held-at-the-563b1284.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2112218156768915726)** · [Prompt Detail](../a-single-red-rose-under-a-glass-cloche-is-held-at-the-563b1284.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -207,7 +207,7 @@ Apricot silk drapes a beautiful young woman with loose brown hair as she recline
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112214534182084642)** · [Prompt Detail](../apricot-silk-drapes-a-beautiful-young-woman-with-loose-brown-hair-24840af8.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2112214534182084642)** · [Prompt Detail](../apricot-silk-drapes-a-beautiful-young-woman-with-loose-brown-hair-24840af8.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -226,7 +226,7 @@ Fresh ferns form the skirt of a beautiful young woman with dark curls, a ripe pe
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111537615686230049)** · [Prompt Detail](../fresh-ferns-form-the-skirt-of-a-beautiful-young-woman-with-dark-5ddea078.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2111537615686230049)** · [Prompt Detail](../fresh-ferns-form-the-skirt-of-a-beautiful-young-woman-with-dark-5ddea078.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -245,7 +245,7 @@ Hard light from frame right strikes an enormous dahlia and the black bob of a be
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111536432888398030)** · [Prompt Detail](../hard-light-from-frame-right-strikes-an-enormous-dahlia-and-the-bl-61b904af.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2111536432888398030)** · [Prompt Detail](../hard-light-from-frame-right-strikes-an-enormous-dahlia-and-the-bl-61b904af.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -264,7 +264,7 @@ Silver sequins cover the dress of a beautiful young woman with a sleek dark bob 
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112554615212232967)** · [Prompt Detail](../silver-sequins-cover-the-dress-of-a-beautiful-young-woman-with-a-65ecca28.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2112554615212232967)** · [Prompt Detail](../silver-sequins-cover-the-dress-of-a-beautiful-young-woman-with-a-65ecca28.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -283,7 +283,7 @@ One tiger lily burns in the gloved hand of a beautiful young woman with a slicke
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112553159704842710)** · [Prompt Detail](../one-tiger-lily-burns-in-the-gloved-hand-of-a-beautiful-young-73e2f505.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2112553159704842710)** · [Prompt Detail](../one-tiger-lily-burns-in-the-gloved-hand-of-a-beautiful-young-73e2f505.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -302,7 +302,7 @@ Strawberry-blonde waves and freckles belong to a beautiful young woman in a simp
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111535406437093881)** · [Prompt Detail](../strawberry-blonde-waves-and-freckles-belong-to-a-beautiful-young--810890a1.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2111535406437093881)** · [Prompt Detail](../strawberry-blonde-waves-and-freckles-belong-to-a-beautiful-young--810890a1.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -383,7 +383,7 @@ Strawberry-blonde waves and freckles belong to a beautiful young woman in a simp
 
 </details>
 
-**[@plasm0](https://x.com/plasm0/status/2111956441745482149)** · [Prompt Detail](../structured-layout-architecture-76983338.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1776 × 2368
+**[@plasm0](https://x.com/plasm0/status/2111956441745482149)** · [Prompt Detail](../structured-layout-architecture-76983338.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1776 × 2368
 
 ---
 
@@ -402,7 +402,7 @@ Dyed ostrich feathers in jewel tones fan from the calm hands of a beautiful youn
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112915385611665409)** · [Prompt Detail](../dyed-ostrich-feathers-in-jewel-tones-fan-from-the-calm-hands-of-acdbd3c8.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2112915385611665409)** · [Prompt Detail](../dyed-ostrich-feathers-in-jewel-tones-fan-from-the-calm-hands-of-acdbd3c8.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -662,7 +662,7 @@ Dyed ostrich feathers in jewel tones fan from the calm hands of a beautiful youn
 
 </details>
 
-**[@plasm0](https://x.com/plasm0/status/2111855176097136973)** · [Prompt Detail](../structured-layout-typography-e2db4575.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1776 × 2368
+**[@plasm0](https://x.com/plasm0/status/2111855176097136973)** · [Prompt Detail](../structured-layout-typography-e2db4575.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1776 × 2368
 
 ---
 
@@ -681,7 +681,7 @@ A red chair holds a beautiful young woman in a mint shop-coat, a flower tucked b
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112213905262960854)** · [Prompt Detail](../a-red-chair-holds-a-beautiful-young-woman-in-a-mint-shop-coat-96eb9711.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2112213905262960854)** · [Prompt Detail](../a-red-chair-holds-a-beautiful-young-woman-in-a-mint-shop-coat-96eb9711.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -700,7 +700,7 @@ A long stem of blue delphinium crosses the frame in the calm hands of a beautifu
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112211926327431592)** · [Prompt Detail](../a-long-stem-of-blue-delphinium-crosses-the-frame-in-the-calm-9c6049ac.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2112211926327431592)** · [Prompt Detail](../a-long-stem-of-blue-delphinium-crosses-the-frame-in-the-calm-9c6049ac.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -719,7 +719,7 @@ Teal cloth lies on the studio floor like shallow water around the ankles of a be
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112551145457475732)** · [Prompt Detail](../teal-cloth-lies-on-the-studio-floor-like-shallow-water-around-the-b8ed8409.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2112551145457475732)** · [Prompt Detail](../teal-cloth-lies-on-the-studio-floor-like-shallow-water-around-the-b8ed8409.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -738,7 +738,7 @@ Coral ranunculus crowd the arms of a beautiful young woman, wet stems against a 
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111533595458228428)** · [Prompt Detail](../coral-ranunculus-crowd-the-arms-of-a-beautiful-young-woman-wet-st-a28b6293.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2111533595458228428)** · [Prompt Detail](../coral-ranunculus-crowd-the-arms-of-a-beautiful-young-woman-wet-st-a28b6293.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -757,7 +757,7 @@ An open parasol painted like a sunrise is held beside the shoulder of a beautifu
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111870482572013765)** · [Prompt Detail](../an-open-parasol-painted-like-a-sunrise-is-held-beside-the-shoulde-c55b6a37.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2111870482572013765)** · [Prompt Detail](../an-open-parasol-painted-like-a-sunrise-is-held-beside-the-shoulde-c55b6a37.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -776,7 +776,7 @@ Cornflowers and poppies crowd the arms of a beautiful young woman with freckles 
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112554054949704171)** · [Prompt Detail](../cornflowers-and-poppies-crowd-the-arms-of-a-beautiful-young-woman-aca638d6.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2112554054949704171)** · [Prompt Detail](../cornflowers-and-poppies-crowd-the-arms-of-a-beautiful-young-woman-aca638d6.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---
 
@@ -795,6 +795,6 @@ Seated on a mint chair, a beautiful young woman wears an emerald silk slip, whit
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111534798636564679)** · [Prompt Detail](../seated-on-a-mint-chair-a-beautiful-young-woman-wears-an-emerald-c904c2ee.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
+**[@TraffAlex](https://x.com/TraffAlex/status/2111534798636564679)** · [Prompt Detail](../seated-on-a-mint-chair-a-beautiful-young-woman-wears-an-emerald-c904c2ee.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 832 × 1280
 
 ---

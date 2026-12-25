@@ -1,6 +1,6 @@
 # Pink coral beneath clear lagoon water
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111552642405044578) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111552642405044578) · [All Prompts](./README.md)
 
 ![Pink coral beneath clear lagoon water](https://media.beatapi.io/prompt-gallery/moss-image/6c488e5801b9d3f5/image.webp)
 

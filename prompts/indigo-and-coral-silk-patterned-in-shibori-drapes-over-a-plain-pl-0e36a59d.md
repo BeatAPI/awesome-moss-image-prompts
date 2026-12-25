@@ -1,6 +1,6 @@
 # Indigo and coral silk, patterned in shibori, drapes over a plain plaster
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111892312615711054) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111892312615711054) · [All Prompts](./README.md)
 
 ![Indigo and coral silk, patterned in shibori, drapes over a plain plaster](https://media.beatapi.io/prompt-gallery/moss-image/e6af0e17aff02422/image.webp)
 

@@ -1,6 +1,6 @@
 # Pink sea foam across black sand
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111572889984000163) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111572889984000163) · [All Prompts](./README.md)
 
 ![Pink sea foam across black sand](https://media.beatapi.io/prompt-gallery/moss-image/f7b5e887aece4ac6/image.webp)
 

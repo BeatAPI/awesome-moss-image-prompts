@@ -1,6 +1,6 @@
 # Nature & animals
 
-[All 58 prompts](../README.md) · [Home](../../README.md) · [Live Prompt Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts)
+[All 58 prompts](../README.md) · [Home](../../README.md) · [Live Prompt Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts)
 
 ### 1. Glass prism casting a rainbow on a windowsill
 
@@ -17,7 +17,7 @@ A small glass prism on a wooden windowsill throws a little rainbow across a slee
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111900775039271308)** · [Prompt Detail](../a-small-glass-prism-on-a-wooden-windowsill-throws-a-little-rainbo-0a1ba4f8.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111900775039271308)** · [Prompt Detail](../a-small-glass-prism-on-a-wooden-windowsill-throws-a-little-rainbo-0a1ba4f8.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -36,7 +36,7 @@ Two lovebirds sit close together on a dark branch of cherry blossom, both rounde
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111581214695969233)** · [Prompt Detail](../two-lovebirds-sit-close-together-on-a-dark-branch-of-cherry-bloss-00592fef.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111581214695969233)** · [Prompt Detail](../two-lovebirds-sit-close-together-on-a-dark-branch-of-cherry-bloss-00592fef.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -55,7 +55,7 @@ Lavender runs along a stone terrace above a cobalt sea, the sprigs thick at the 
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111552642405044578)** · [Prompt Detail](../lavender-runs-along-a-stone-terrace-above-a-cobalt-sea-the-sprigs-46ff1093.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111552642405044578)** · [Prompt Detail](../lavender-runs-along-a-stone-terrace-above-a-cobalt-sea-the-sprigs-46ff1093.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -74,7 +74,7 @@ Electric green tea plants swirl over a ridge, the rows glossy and sharply shaped
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111552642405044578)** · [Prompt Detail](../electric-green-tea-plants-swirl-over-a-ridge-the-rows-glossy-and-49ff4043.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111552642405044578)** · [Prompt Detail](../electric-green-tea-plants-swirl-over-a-ridge-the-rows-glossy-and-49ff4043.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -119,7 +119,7 @@ STYLE: Real scientific macro photography, organic, imperfect and alive, beautifu
 
 </details>
 
-**[@plasm0](https://x.com/plasm0/status/2112621221867348016)** · [Prompt Detail](../photo-a-real-top-down-macro-photograph-of-a-real-laboratory-petri-7265eab4.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 4000 × 4000
+**[@plasm0](https://x.com/plasm0/status/2112621221867348016)** · [Prompt Detail](../photo-a-real-top-down-macro-photograph-of-a-real-laboratory-petri-7265eab4.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 4000 × 4000
 
 ---
 
@@ -138,7 +138,7 @@ Orange blossom crowds the frame, a flowering branch leaned against a pale Medite
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111572889984000163)** · [Prompt Detail](../orange-blossom-crowds-the-frame-a-flowering-branch-leaned-against-71c17d88.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111572889984000163)** · [Prompt Detail](../orange-blossom-crowds-the-frame-a-flowering-branch-leaned-against-71c17d88.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -157,7 +157,7 @@ Red rock walls hold a single green river at sunrise, the canyon tall, narrow, an
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111900775039271308)** · [Prompt Detail](../red-rock-walls-hold-a-single-green-river-at-sunrise-the-canyon-7599f84d.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111900775039271308)** · [Prompt Detail](../red-rock-walls-hold-a-single-green-river-at-sunrise-the-canyon-7599f84d.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -176,7 +176,7 @@ A pink-lit iceberg rises out of deep cobalt water, huge against the dark and per
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111900775039271308)** · [Prompt Detail](../a-pink-lit-iceberg-rises-out-of-deep-cobalt-water-huge-against-th-6d251c44.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111900775039271308)** · [Prompt Detail](../a-pink-lit-iceberg-rises-out-of-deep-cobalt-water-huge-against-th-6d251c44.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -195,7 +195,7 @@ A single flamingo stands in an impossible pink soda lake, and the reflection sit
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111581214695969233)** · [Prompt Detail](../a-single-flamingo-stands-in-an-impossible-pink-soda-lake-and-the-8465b67e.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111581214695969233)** · [Prompt Detail](../a-single-flamingo-stands-in-an-impossible-pink-soda-lake-and-the-8465b67e.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -214,7 +214,7 @@ Pink foam curls across wet black sand at sunrise, and pieces of sea-glass green 
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111572889984000163)** · [Prompt Detail](../pink-foam-curls-across-wet-black-sand-at-sunrise-and-pieces-of-b9b6fc9b.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111572889984000163)** · [Prompt Detail](../pink-foam-curls-across-wet-black-sand-at-sunrise-and-pieces-of-b9b6fc9b.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -233,7 +233,7 @@ A sunbird perches on a red-hot poker bloom, beak near the nectar and the whole b
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111581214695969233)** · [Prompt Detail](../a-sunbird-perches-on-a-red-hot-poker-bloom-beak-near-the-nectar-a860f0bd.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111581214695969233)** · [Prompt Detail](../a-sunbird-perches-on-a-red-hot-poker-bloom-beak-near-the-nectar-a860f0bd.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -252,7 +252,7 @@ A lilac-breasted roller lifts over a field of red sorghum with both wings spread
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111581214695969233)** · [Prompt Detail](../a-lilac-breasted-roller-lifts-over-a-field-of-red-sorghum-with-bo-b12d25f3.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111581214695969233)** · [Prompt Detail](../a-lilac-breasted-roller-lifts-over-a-field-of-red-sorghum-with-bo-b12d25f3.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -271,6 +271,6 @@ Filtered emerald light fills a fern greenhouse, and white blossoms open among th
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111572889984000163)** · [Prompt Detail](../filtered-emerald-light-fills-a-fern-greenhouse-and-white-blossoms-b22ffd8f.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111572889984000163)** · [Prompt Detail](../filtered-emerald-light-fills-a-fern-greenhouse-and-white-blossoms-b22ffd8f.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---

@@ -1,6 +1,6 @@
 # A red chair holds a beautiful young woman in a mint shop-coat
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112213905262960854) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112213905262960854) · [All Prompts](./README.md)
 
 ![A red chair holds a beautiful young woman in a mint shop-coat](https://media.beatapi.io/prompt-gallery/moss-image/6b1dd33f2cf038fd/image.webp)
 

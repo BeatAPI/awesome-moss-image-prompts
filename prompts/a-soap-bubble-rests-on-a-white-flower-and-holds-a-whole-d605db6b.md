@@ -1,6 +1,6 @@
 # Soap bubble holding a miniature world
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111900775039271308) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111900775039271308) · [All Prompts](./README.md)
 
 ![Soap bubble holding a miniature world](https://media.beatapi.io/prompt-gallery/moss-image/5b7d1a4257bfd965/image.webp)
 

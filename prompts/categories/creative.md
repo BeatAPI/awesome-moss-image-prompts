@@ -1,6 +1,6 @@
 # Creative & cinematic
 
-[All 58 prompts](../README.md) · [Home](../../README.md) · [Live Prompt Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts)
+[All 58 prompts](../README.md) · [Home](../../README.md) · [Live Prompt Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts)
 
 ### 1. Airport inspection of a time traveler suitcase
 
@@ -93,7 +93,7 @@
 
 </details>
 
-**[@plasm0](https://x.com/plasm0/status/2112345075023790242)** · [Prompt Detail](../structured-layout-layout-3f7bb51d.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 3168 × 2368
+**[@plasm0](https://x.com/plasm0/status/2112345075023790242)** · [Prompt Detail](../structured-layout-layout-3f7bb51d.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 3168 × 2368
 
 ---
 
@@ -112,7 +112,7 @@ Dyed silk lifts in a windy courtyard, and hanging sheets of jewel color move bet
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112934497620492685)** · [Prompt Detail](../dyed-silk-lifts-in-a-windy-courtyard-and-hanging-sheets-of-jewel-12695404.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2112934497620492685)** · [Prompt Detail](../dyed-silk-lifts-in-a-windy-courtyard-and-hanging-sheets-of-jewel-12695404.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -131,7 +131,7 @@ Indigo and coral silk, patterned in shibori, drapes over a plain plaster block i
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111892312615711054)** · [Prompt Detail](../indigo-and-coral-silk-patterned-in-shibori-drapes-over-a-plain-pl-0e36a59d.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111892312615711054)** · [Prompt Detail](../indigo-and-coral-silk-patterned-in-shibori-drapes-over-a-plain-pl-0e36a59d.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -150,7 +150,7 @@ Mounds of raw pigment form a courtyard stair in ochre, cobalt, and vine black, t
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111892312615711054)** · [Prompt Detail](../mounds-of-raw-pigment-form-a-courtyard-stair-in-ochre-cobalt-and-13acdee3.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111892312615711054)** · [Prompt Detail](../mounds-of-raw-pigment-form-a-courtyard-stair-in-ochre-cobalt-and-13acdee3.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -169,7 +169,7 @@ Beach sand holds a circular mirror that reflects a violet sky while the real sky
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112580497863835828)** · [Prompt Detail](../beach-sand-holds-a-circular-mirror-that-reflects-a-violet-sky-whi-2efefd41.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2112580497863835828)** · [Prompt Detail](../beach-sand-holds-a-circular-mirror-that-reflects-a-violet-sky-whi-2efefd41.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -188,7 +188,7 @@ Colored strings drop from ceiling to floor in the hundreds, and only the nearest
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112580497863835828)** · [Prompt Detail](../colored-strings-drop-from-ceiling-to-floor-in-the-hundreds-and-on-2e032d18.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2112580497863835828)** · [Prompt Detail](../colored-strings-drop-from-ceiling-to-floor-in-the-hundreds-and-on-2e032d18.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -207,7 +207,7 @@ Saturated blue walls enclose a quiet courtyard where one orange tree stands heav
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111552642405044578)** · [Prompt Detail](../saturated-blue-walls-enclose-a-quiet-courtyard-where-one-orange-t-32c576c4.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111552642405044578)** · [Prompt Detail](../saturated-blue-walls-enclose-a-quiet-courtyard-where-one-orange-t-32c576c4.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -226,7 +226,7 @@ Matte fruit sculptures the size of benches fill a garden in lime, grape purple, 
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112934497620492685)** · [Prompt Detail](../matte-fruit-sculptures-the-size-of-benches-fill-a-garden-in-lime-751ba9a5.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2112934497620492685)** · [Prompt Detail](../matte-fruit-sculptures-the-size-of-benches-fill-a-garden-in-lime-751ba9a5.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -245,7 +245,7 @@ Imperfect blocks of color cover a tall wall, and a roller still wet with turquoi
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112580497863835828)** · [Prompt Detail](../imperfect-blocks-of-color-cover-a-tall-wall-and-a-roller-still-6467a467.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2112580497863835828)** · [Prompt Detail](../imperfect-blocks-of-color-cover-a-tall-wall-and-a-roller-still-6467a467.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -264,7 +264,7 @@ Rose and turquoise ink bloom through a tank of clear water, caught while the plu
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111892312615711054)** · [Prompt Detail](../rose-and-turquoise-ink-bloom-through-a-tank-of-clear-water-caught-70c14d6c.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111892312615711054)** · [Prompt Detail](../rose-and-turquoise-ink-bloom-through-a-tank-of-clear-water-caught-70c14d6c.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -283,7 +283,7 @@ Powdered pigment hangs in a loose circle, lifted by a soft current of air and fr
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111892312615711054)** · [Prompt Detail](../powdered-pigment-hangs-in-a-loose-circle-lifted-by-a-soft-current-ceda51a4.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111892312615711054)** · [Prompt Detail](../powdered-pigment-hangs-in-a-loose-circle-lifted-by-a-soft-current-ceda51a4.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -302,7 +302,7 @@ Concentric rings of flat color samples cover a wall like a target, exact and eve
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112934497620492685)** · [Prompt Detail](../concentric-rings-of-flat-color-samples-cover-a-wall-like-a-target-e58f754a.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2112934497620492685)** · [Prompt Detail](../concentric-rings-of-flat-color-samples-cover-a-wall-like-a-target-e58f754a.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -321,7 +321,7 @@ Solid fields of color glow from a tower of vintage televisions stacked in a mood
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112934497620492685)** · [Prompt Detail](../solid-fields-of-color-glow-from-a-tower-of-vintage-televisions-st-d62d8394.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2112934497620492685)** · [Prompt Detail](../solid-fields-of-color-glow-from-a-tower-of-vintage-televisions-st-d62d8394.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -340,7 +340,7 @@ A soap bubble rests on a white flower and holds a whole garden inside the curved
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111900775039271308)** · [Prompt Detail](../a-soap-bubble-rests-on-a-white-flower-and-holds-a-whole-d605db6b.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111900775039271308)** · [Prompt Detail](../a-soap-bubble-rests-on-a-white-flower-and-holds-a-whole-d605db6b.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---
 
@@ -359,6 +359,6 @@ Soap film swells from a standing wand into a giant bubble that holds a tiny floa
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2112580497863835828)** · [Prompt Detail](../soap-film-swells-from-a-standing-wand-into-a-giant-bubble-that-f4cae3ce.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2112580497863835828)** · [Prompt Detail](../soap-film-swells-from-a-standing-wand-into-a-giant-bubble-that-f4cae3ce.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---

@@ -1,6 +1,6 @@
 # Emerald light in a fern greenhouse
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111572889984000163) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111572889984000163) · [All Prompts](./README.md)
 
 ![Emerald light in a fern greenhouse](https://media.beatapi.io/prompt-gallery/moss-image/bb715bfdac908326/image.webp)
 

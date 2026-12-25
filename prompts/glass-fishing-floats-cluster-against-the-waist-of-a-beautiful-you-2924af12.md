@@ -1,6 +1,6 @@
 # Glass fishing floats cluster against the waist of a beautiful young woman
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111869204294996392) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111869204294996392) · [All Prompts](./README.md)
 
 ![Glass fishing floats cluster against the waist of a beautiful young woman](https://media.beatapi.io/prompt-gallery/moss-image/a5b498ef1d508794/image.webp)
 

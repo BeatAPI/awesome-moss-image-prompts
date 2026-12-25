@@ -1,6 +1,6 @@
 # Coral ranunculus crowd the arms of a beautiful young woman, wet stems
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111533595458228428) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111533595458228428) · [All Prompts](./README.md)
 
 ![Coral ranunculus crowd the arms of a beautiful young woman, wet stems](https://media.beatapi.io/prompt-gallery/moss-image/744285056437078e/image.webp)
 

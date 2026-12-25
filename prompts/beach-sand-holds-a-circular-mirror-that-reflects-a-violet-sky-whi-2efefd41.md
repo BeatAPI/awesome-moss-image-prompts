@@ -1,6 +1,6 @@
 # Circular mirror on a quiet beach
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112580497863835828) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112580497863835828) · [All Prompts](./README.md)
 
 ![Circular mirror on a quiet beach](https://media.beatapi.io/prompt-gallery/moss-image/f9c012f3892d2436/image.webp)
 

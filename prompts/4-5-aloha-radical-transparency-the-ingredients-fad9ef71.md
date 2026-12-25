@@ -1,6 +1,6 @@
 # Ingredient transparency poster for a health food brand
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@ting_](https://x.com/ting_/status/2111657816369107375) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@ting_](https://x.com/ting_/status/2111657816369107375) · [All Prompts](./README.md)
 
 ![Ingredient transparency poster for a health food brand](https://media.beatapi.io/prompt-gallery/moss-image/0bec7e72abb790b9/image.webp)
 

@@ -1,6 +1,6 @@
 # Flamingo on a pink soda lake
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111581214695969233) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111581214695969233) · [All Prompts](./README.md)
 
 ![Flamingo on a pink soda lake](https://media.beatapi.io/prompt-gallery/moss-image/2ac518a9127e4fd1/image.webp)
 

@@ -9,7 +9,7 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parent.parent
-UTM = 'utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts'
+UTM = 'utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts'
 GALLERY_EN = f'https://beatapi.io/moss-image-prompts?{UTM}'
 GALLERY_ZH = f'https://beatapi.io/zh/moss-image-prompts?{UTM}'
 PRICING_EN = f'https://beatapi.io/pricing?{UTM}'

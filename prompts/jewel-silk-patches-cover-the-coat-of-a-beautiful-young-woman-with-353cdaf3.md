@@ -1,6 +1,6 @@
 # Jewel-silk patches cover the coat of a beautiful young woman with wavy
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112212410333286639) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112212410333286639) · [All Prompts](./README.md)
 
 ![Jewel-silk patches cover the coat of a beautiful young woman with wavy](https://media.beatapi.io/prompt-gallery/moss-image/7211a37d075b6c0a/image.webp)
 

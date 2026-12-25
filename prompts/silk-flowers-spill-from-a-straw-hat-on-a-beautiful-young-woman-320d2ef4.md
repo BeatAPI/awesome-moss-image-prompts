@@ -1,6 +1,6 @@
 # Silk flowers spill from a straw hat on a beautiful young woman
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111873799628996678) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111873799628996678) · [All Prompts](./README.md)
 
 ![Silk flowers spill from a straw hat on a beautiful young woman](https://media.beatapi.io/prompt-gallery/moss-image/bd3fa552b23ef617/image.webp)
 
