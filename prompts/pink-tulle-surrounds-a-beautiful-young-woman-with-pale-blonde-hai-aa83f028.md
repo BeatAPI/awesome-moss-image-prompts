@@ -1,6 +1,6 @@
 # Pink tulle surrounds a beautiful young woman with pale blonde hair, silver
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112914789076701411) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112914789076701411) · [All Prompts](./README.md)
 
 ![Pink tulle surrounds a beautiful young woman with pale blonde hair, silver](https://media.beatapi.io/prompt-gallery/moss-image/38d99c6beba4ba27/image.webp)
 

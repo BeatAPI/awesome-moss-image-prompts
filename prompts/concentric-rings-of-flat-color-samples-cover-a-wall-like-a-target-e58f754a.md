@@ -1,6 +1,6 @@
 # Concentric rings of color samples
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112934497620492685) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112934497620492685) · [All Prompts](./README.md)
 
 ![Concentric rings of color samples](https://media.beatapi.io/prompt-gallery/moss-image/a31c4f3e90357205/image.webp)
 

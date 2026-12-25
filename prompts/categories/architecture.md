@@ -1,6 +1,6 @@
 # Architecture & spaces
 
-[All 58 prompts](../README.md) · [Home](../../README.md) · [Live Prompt Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts)
+[All 58 prompts](../README.md) · [Home](../../README.md) · [Live Prompt Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts)
 
 ### 1. Colonnade framing a different sky in every arch
 
@@ -17,6 +17,6 @@ Each stone arch of a colonnade frames a different sky, cobalt in the nearest ope
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111572889984000163)** · [Prompt Detail](../each-stone-arch-of-a-colonnade-frames-a-different-sky-cobalt-in-82bc1ebd.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111572889984000163)** · [Prompt Detail](../each-stone-arch-of-a-colonnade-frames-a-different-sky-cobalt-in-82bc1ebd.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---

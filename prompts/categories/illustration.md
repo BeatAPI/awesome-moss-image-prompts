@@ -1,6 +1,6 @@
 # Illustration & anime
 
-[All 58 prompts](../README.md) · [Home](../../README.md) · [Live Prompt Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts)
+[All 58 prompts](../README.md) · [Home](../../README.md) · [Live Prompt Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts)
 
 ### 1. Pink coral beneath clear lagoon water
 
@@ -17,6 +17,6 @@ Clear lagoon water shows a field of pink coral spread below like a painting, eve
 
 </details>
 
-**[@TraffAlex](https://x.com/TraffAlex/status/2111552642405044578)** · [Prompt Detail](../clear-lagoon-water-shows-a-field-of-pink-coral-spread-below-like-b1871f76.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
+**[@TraffAlex](https://x.com/TraffAlex/status/2111552642405044578)** · [Prompt Detail](../clear-lagoon-water-shows-a-field-of-pink-coral-spread-below-like-b1871f76.md) · [Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · 1024 × 1024
 
 ---

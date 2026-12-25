@@ -1,6 +1,6 @@
 # Orange tree in a blue courtyard
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111552642405044578) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2111552642405044578) · [All Prompts](./README.md)
 
 ![Orange tree in a blue courtyard](https://media.beatapi.io/prompt-gallery/moss-image/5cf1813beaf360d1/image.webp)
 

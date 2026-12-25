@@ -1,6 +1,6 @@
 # Dyed ostrich feathers in jewel tones fan from the calm hands of
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112915385611665409) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112915385611665409) · [All Prompts](./README.md)
 
 ![Dyed ostrich feathers in jewel tones fan from the calm hands of](https://media.beatapi.io/prompt-gallery/moss-image/edf34839762d0f7c/image.webp)
 

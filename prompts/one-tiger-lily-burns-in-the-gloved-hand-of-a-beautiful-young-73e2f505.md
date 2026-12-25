@@ -1,6 +1,6 @@
 # One tiger lily burns in the gloved hand of a beautiful young
 
-[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112553159704842710) · [All Prompts](./README.md)
+[Web Gallery](https://beatapi.io/moss-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-moss-image-prompts) · [@TraffAlex](https://x.com/TraffAlex/status/2112553159704842710) · [All Prompts](./README.md)
 
 ![One tiger lily burns in the gloved hand of a beautiful young](https://media.beatapi.io/prompt-gallery/moss-image/59acb9fb2c422e16/image.webp)
 
